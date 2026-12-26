@@ -240,18 +240,100 @@ select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:
 .ar b{font-variant-numeric:tabular-nums}
 .ar>.x{padding:4px 0;width:100%}
 .ar>.x.sure{grid-column:1/-1;width:auto;justify-self:end;padding:4px 8px}
-</style></head><body>
+</style><style>
+.row>*{min-width:0}.row>input[type=date]{width:9rem!important;max-width:100%}.row select{max-width:100%}
+#jobPick{width:min(48vw,260px)}
+#kdays .cal input{padding:4px 0;min-width:0}
+#ascard .aj .f3 .jc input{padding-inline:2px}
+#taxcard table{font-size:.8rem}#taxcard td{white-space:normal}
+#jform label,#pform label{min-width:0}
+#jform,#pform,#lform{padding-top:12px}
+#cedit input[type=date]{width:100%}
+#bkcard .btn{min-width:0}
+@media(max-width:360px){.row:has(input[type=date]){display:flex;flex-wrap:wrap}.row:has(input[type=date])>input{width:100%!important}.wrap .quick button{font-size:.74rem;padding:2px}}
+body{word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.wrap{max-width:660px;gap:14px}
+.wrap:not([data-on="book"])>[data-tab="book"]{display:none}
+.card,.hero,dialog{border-radius:20px;padding:20px;box-shadow:0 3px 12px #14342805}
+button{cursor:pointer;font:inherit;color:inherit;touch-action:manipulation}
+button.x,.btn,.lg-form input,.lg-form select,select,input[type=number]{border-radius:10px;min-height:40px;box-sizing:border-box}
+h1{font-size:1.28rem;letter-spacing:-.05em}
+h2{font-size:1rem;letter-spacing:-.03em;color:var(--fg);text-transform:none}
+.mast,.period{display:flex;align-items:center;justify-content:space-between}
+.mast .x{border:0;background:var(--card);padding:6px 13px;border-radius:18px;color:var(--accent);font-weight:650}
+.balance{background:radial-gradient(ellipse at 112% -30%,#3d9783,transparent 59%),#104b3d;color:#e2f9ed;padding:22px;border-radius:22px;font-size:.86rem}
+.balance strong{display:block;color:white;font-size:clamp(1.85rem,8vw,2.75rem);letter-spacing:-.04em;line-height:1.25;margin:8px 0 3px}
+#kr{color:#badbce;font-size:.78rem}
+.balance button,.link,.period button:not(.x){background:transparent;border:none;padding:5px 0}
+.balance button{color:#bbf7d7}.link{color:var(--accent);font-size:.85rem;font-weight:600}
+.balance .bar{margin:22px 0 9px;background:#ffffff30;height:7px}
+#progress{background:#a3ecc0}#goalLine{font-size:.8rem}
+.quick,#numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.quick button{display:flex;align-items:center;justify-content:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:14px;font-size:.85rem;font-weight:600;min-height:52px}
+.quick b{font-size:1.25rem;color:var(--accent)}.quick button:nth-child(2) b{color:#d56c42}
+.quick svg{width:18px;fill:none;stroke:var(--accent);stroke-width:2}
+.period{justify-content:flex-start;gap:10px}.period button:not(.x){font:1.6rem system-ui;padding:0 6px}.period .x{margin-left:auto;min-height:32px}
+#numbers>div{display:grid;gap:4px}#numbers strong{font-size:clamp(.92rem,3.5vw,1.25rem)}
+#numbers small,.small{font-size:.8rem;color:var(--muted)}
+#breakdown{padding-bottom:14px;border-bottom:1px solid var(--line)}#breakdown .bar{display:flex;gap:2px;margin-bottom:12px;background:transparent}
+#breakdown .row,#recent .row,#forecast .row,.past .row{font-size:.85rem;padding:4px 0}
+#breakdown i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+#recent:empty{display:none}#forecast strong{font-size:1.23rem;color:var(--accent)}
+dialog{width:min(92vw,440px);background:var(--card);border:1px solid var(--line);color:var(--fg);box-sizing:border-box}
+dialog::backdrop{background:#08271c80}
+.lg-form input,.lg-form select, #jform input,#pform input{font-size:16px;min-height:44px}
+#jform,#pform,#cedit{grid-template-columns:repeat(2,minmax(0,1fr))}
+#jform label[style*="span 3"],#pform .s4,#cedit>span{grid-column:1/-1!important}
+#pform .s2{grid-column:span 1}
+input[type=date]{box-sizing:border-box;min-width:0;max-width:100%}
+input[type=checkbox]{min-height:0!important}
+.aj .f3{grid-template-columns:repeat(4,minmax(0,1fr))}.aj input[type=number]{min-width:0}
+.cc input{font-size:.82rem;min-height:34px;border-radius:6px}.ws b{overflow-wrap:anywhere}
+.cc .dn{min-height:26px}.cc .dn.today{background:var(--accent);color:var(--accent-fg)}
+.lg-form label{font-size:.84rem}.tabs .tb{font-size:.75rem}
+.ob-opt{border-radius:16px;padding:16px}.ob-body h2{font-size:1.65rem;letter-spacing:-.05em}.ob-dots i.on{width:26px}
+.ar{grid-template-columns:1fr}.past{padding:10px 0;border-top:1px solid var(--line)}
+#bkcard label.btn{text-align:center}.ai>input[type=number],.ai>select{min-height:36px}
+@media(max-width:450px){body{padding-inline:12px}.card,dialog{padding:15px}.quick button{gap:2px;font-size:.78rem}.balance{padding:18px}.cal{grid-template-columns:repeat(7,minmax(0,1fr)) 2.6rem}.row{gap:6px}.ai,.aih{grid-template-columns:minmax(0,1fr) 3.35rem 2.8rem 3rem 1.6rem}}
+</style>
+</head><body>
 
 
-<div class="wrap" data-on="home" data-est="0">
-  <div data-tab="home">
-    <h1>워홀 저축 계산기<button class="tip" type="button" aria-label="설명 보기" data-tip="가정값을 입력하면 예상 저축액이 자동 계산돼요. 단위는 AUD(호주달러)이고, 모든 금액은 예상치예요.">i</button></h1>
-  </div>
+<p hidden class="warn" role="alert" id="storageWarning">이 브라우저에 저장하지 못했어요. 탭을 닫기 전에 저장 공간과 브라우저 설정을 확인하세요.</p><div class="wrap" data-on="home" data-est="0">
+<header class="mast" data-tab="home"><h1>워홀 저축 계산기</h1><button id="phase" class="x"></button></header>
+<section data-tab="home" class="balance">
+  <div class="row"><span>현재 보유액 · AUD</span><button id="goalLink">목표 설정 ↗</button></div>
+  <strong id="balance"></strong><span id="kr"></span>
+  <div class="bar"><div id="progress"></div></div><div class="row" id="goalLine"></div>
+</section>
+<div data-tab="home" class="quick">
+  <button id="newPay"><b>＋</b> 수입 기록</button>
+  <button id="newExpense"><b>−</b> 지출 기록</button>
+  <button id="hours"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>근무 기록</button>
+</div>
+<section class="card" data-tab="home" id="monthReport">
+  <div class="period"><button id="earlier" aria-label="이전 달">‹</button><strong id="monthName"></strong><button id="later" aria-label="다음 달">›</button><button class="x" id="thisMonth">이번 달</button></div>
+  <div id="numbers"></div><div id="breakdown"></div>
+  <div class="row"><h2>최근 내역</h2><button class="link" id="seeAll">가계부 열기 ↗</button></div>
+  <div id="recent"></div>
+</section>
+<section class="card" data-tab="home" id="planner">
+  <div class="row"><h2>저축 계획</h2><button class="link" id="editPlan">계획 수정</button></div>
+  <div id="forecast"></div>
+</section>
+<dialog aria-label="내 워홀 계획" id="planDialog"><form id="planForm" class="lg-form">
+  <div class="row full"><h2>내 워홀 계획</h2><button type="button" class="x" id="closePlan">닫기</button></div>
+  <label class="full">현재 단계<select id="stage"><option>출국 준비</option><option>구직 중</option><option>근무 중</option><option>여행 · 휴식</option></select></label>
+  <label class="full" id="seedLabel">기록 시작 전 보유액 ($)<input id="seed" type="number" min="0" step="0.01"></label>
+  <label>주 실수령 예상 ($)<input id="earn" type="number" min="0" step="0.01"></label>
+  <label>주 생활비 예상 ($)<input id="cost" type="number" min="0" step="0.01"></label>
+  <label>목표 총액 ($)<input id="target" type="number" min="0" step="0.01"></label>
+  <label>목표일<input id="deadline" type="date"></label>
+  <p class="note full">생활비에는 반복 지출도 포함해 주세요. 계획에 입력한 금액은 실제 잔액에 반영되지 않아요.</p>
+  <button class="btn full">저장하기</button>
+</form></dialog>
 
-  <div class="card hint" id="hint" data-tab="home" hidden>
-    <p><b>처음이세요?</b> 먼저 <b>설정</b> 탭에서 시급을 입력하고, <b>급여</b> 탭 달력에 일한 시간을 적어 보세요.</p>
-    <button class="btn" id="hintgo" type="button">설정으로 가기</button>
-  </div>
+  <div class="card" data-tab="pay"><div class="row"><label for="jobPick">급여를 볼 직장</label><select id="jobPick"></select></div><button id="gotoJob" class="link">직장과 시급 설정 ↗</button></div>
   <div class="hero" id="hmnet" data-tab="pay" aria-live="polite">
     <div class="lab" id="hmlab">실수령</div>
     <div class="big" id="hmnetv">$0</div>
@@ -284,7 +366,7 @@ select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:
     <div class="row" style="grid-template-columns:auto 1fr auto"><button class="x" id="mprev" type="button" aria-label="이전">◀</button><b style="text-align:center;font-variant-numeric:tabular-nums" id="mlabel"></b><button class="x" id="mnext" type="button" aria-label="다음">▶</button></div>
     <div class="rsbar"><select id="kws" aria-label="로스터 시작 요일"></select><button class="x" id="kfull" type="button">전체 달력 보기</button></div>
     <div id="klegend" class="klegend" hidden></div>
-    <div id="kdays"></div>
+    <p class="note">공휴일 지정은 모든 직장에 적용돼요. 야간·초과근무 수당은 자동으로 더하지 않아요. 무급 휴게를 뺀 시간(예: 7시간 30분은 7.5)을 입력하세요. 날짜를 눌러 공휴일을 지정해요. 기록한 시급은 고정되고, 시간을 지우고 다시 입력하면 새 시급이 적용돼요.</p><div id="kdays"></div>
     <p class="note" id="mtot"></p>
     <div class="jsum">
       <div class="row"><span class="muted">급여 주기</span><span id="kper"></span></div>
@@ -309,42 +391,45 @@ select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:
   </details>
 
   <div class="card" id="estcard" data-tab="set">
+    <p class="note">기록은 현재 브라우저에만 저장돼요. 기기를 옮기거나 브라우저 데이터를 지우기 전에 아래에서 백업하세요.</p>
+    <div class="row"><label for="manualFX">환율 (1 AUD당 원)</label><input type="number" min="0.01" step="0.01" id="manualFX"></div>
     <div class="row"><span>설정 도우미</span><button class="x" id="onbre" type="button">다시 시작</button></div>
     <div class="row"><span>사용법 둘러보기</span><button class="x" id="tourre" type="button">다시 보기</button></div>
     <div class="row"><label for="esttog">예상 저축액 보기<button class="tip" type="button" aria-label="설명 보기" data-tip="켜면 시작일·종료일 기준 예상 저축액, 내역 표, 예상 최종 저축액과 근무 일수·시간 입력이 보여요. 일할 기간이 정해져 있을 때(예: 세컨 비자 88일) 편해요.">i</button></label><input id="esttog" type="checkbox" style="width:22px;height:22px;min-width:0"></div>
   </div>
   <details class="card" id="ascard" data-tab="set" open>
     <summary><h2>가정값 (수정 가능)</h2></summary>
-    <div id="ajobs"></div>
+    <p class="note">직장별 시급을 입력하세요. 급여 주기는 급여 탭에서 직장을 선택해 설정해요. 예상 세율과 슈퍼 비율은 공통이에요.</p><div id="ajobs"></div>
     <button class="btn" id="ajadd" type="button">+ 직장 추가</button>
     <div id="warn" class="warn" hidden></div>
     <div class="row"><label for="tx">세율 (%)</label><input id="tx" type="number" step="0.5" value="15"></div>
     <div class="row"><label for="sp">슈퍼 (%)</label><input id="sp" type="number" step="0.5" value="12"></div>
-    <div id="aitems"></div>
+    <p class="note">공제는 첫 번째 직장 급여에서만 차감해요. 여기서 설정한 지출은 예상치예요. 실제 반복 지출은 가계부에서 등록하세요.</p><div id="aitems"></div>
     <button class="btn" id="aadd" type="button">+ 항목 추가</button>
   </details>
 
-  <div class="card" id="juliacard" data-tab="home">
-    <details class="fold">
-    <summary><h2 id="jtitle">Saving</h2></summary>
+  <div class="card" id="juliacard" data-tab="book">
+    <details class="fold" open>
+    <summary><h2 id="jtitle">이번 지역 순저축</h2></summary>
     <div class="fold-body">
     <div class="lg-form" id="cedit">
       <label>회사 또는 지역 이름<input id="cname" type="text" maxlength="40" placeholder="회사 또는 지역명을 기재해 주세요"></label>
       <label>시작일<input id="cstart" type="date"><button class="x" id="cstartx" type="button">날짜 지우기</button></label>
-      <span class="tipwrap"><button class="x" id="creset" type="button">Reset</button><button class="tip" type="button" aria-label="설명 보기" data-tip="Reset은 이 카드의 받은 돈·지출 내역만 비우고 이름·시작일을 새로 정할 수 있게 해요. 비우기 전 합계는 총 저축에 &#x27;이전 기록&#x27;으로 남고, Payslip·세금 계산은 지워지지 않고 계속 쌓여요.">i</button></span>
+      <span class="tipwrap"><button class="x" id="creset" type="button">이 지역 기록 보관</button><button class="tip" type="button" aria-label="설명 보기" data-tip="현재 수입과 지출 내역을 보관해요. 홈의 기존 세이빙에서 확인할 수 있고 총액에는 계속 포함돼요. 급여 탭의 직장과 시급은 설정에서 따로 변경해 주세요.">i</button></span>
     </div>
     <p id="jnote" hidden></p>
-    <form class="lg-form" id="jform">
+    <details id="payFold"><summary><h2>수입 추가</h2></summary><form class="lg-form" id="jform">
       <label>날짜<input id="jdate" type="date" required></label>
       <label>세전<input id="jgi" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00" required></label>
-      <label>공과금<input id="jui" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></label>
+      <label>기타 공제<input id="jui" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></label>
       <label>슈퍼<input id="jsu" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></label>
       <label style="grid-column:span 1">세후 (입금액)<input id="jamt" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="0.00" required></label>
       <label style="grid-column:span 3">회사명<input id="jco" type="text" maxlength="60" value=""></label>
+      <label class="full">실제 원천징수액 (PAYG · 선택)<input type="number" min="0" step="0.01" placeholder="페이슬립의 Tax withheld" id="jtaxIn"></label>
       <label class="full">메모<input id="jmemo" type="text" maxlength="60" placeholder="예: 첫 급여 (11/26~12/9)"></label>
       <label class="full" style="flex-direction:row;align-items:center;gap:8px"><input id="jlink" type="checkbox" checked style="width:auto"> Payslip에도 같이 기록 (세금 계산에 반영)</label>
       <button class="btn full" type="submit">받은 돈 추가</button>
-    </form>
+    </form></details>
     <details class="fold">
     <summary><h2>받은 돈 내역</h2></summary>
     <div class="fold-body">
@@ -358,33 +443,36 @@ select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:
     <form class="lg-form" id="lform">
       <label>날짜<input id="ldate" type="date" required></label>
       <label>금액 (AUD)<input id="lamt" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="0.00" required></label>
-      <label class="full">메모<input id="lmemo" type="text" maxlength="60" placeholder="예: 마트, 이체"></label>
+      <label>분류<select id="category"></select></label>
+      <label>반복<select id="repeat"><option value="">한 번만</option><option value="7">매주</option><option value="14">2주마다</option><option value="28">28일마다</option><option value="month">매달</option></select></label>
+      <label class="full">메모<input id="lmemo" type="text" maxlength="60" placeholder="예: 마트 장보기"></label>
       <button class="btn full" type="submit">지출 추가</button>
     </form>
+    <p class="note">반복 지출은 입력일을 시작으로 앱을 열 때마다 지난 회차까지 기록해요. 한 건을 삭제해도 반복은 유지돼요.</p><div id="repeatList"></div>
     <ul class="lg-list" id="llist"></ul>
     <p class="empty" id="lempty">아직 지출 기록이 없어요.</p>
     </div>
     </details>
     <div class="jsum">
       <div class="row"><span>세전 합계</span><span id="jgross">$0</span></div>
-      <div class="row"><span>공과금 합계</span><span id="jutil">$0</span></div>
+      <div class="row"><span>기타 공제 합계</span><span id="jutil">$0</span></div>
       <div class="row jtotal"><span>세후 총 합계 (실제 받은 돈)</span><b id="jtot">$0</b></div>
     </div>
     <p class="note" id="lstatus"></p>
     </div>
     </details>
     <div class="jsum" style="border-top:0;padding-top:0">
-      <div class="row jtotal"><span>Total Saving<button class="tip" type="button" aria-label="설명 보기" data-tip="Total Saving = 받은 돈 − 지출">i</button></span><b id="jts">$0</b></div>
+      <div class="row jtotal"><span>이번 지역 순저축<button class="tip" type="button" aria-label="설명 보기" data-tip="이번 지역 순저축 = 받은 돈 − 지출">i</button></span><b id="jts">$0</b></div>
     </div>
   </div>
 
   <div class="card" id="basecard" data-tab="home">
-    <h2>총 저축</h2>
-    <div class="row"><label for="lgoal">저축 목표 (AUD)</label><input id="lgoal" type="number" step="100" placeholder="0"></div>
+    <h2>저축 상세</h2>
+    <div class="row"><label for="lgoal">목표 총액 (AUD)</label><input id="lgoal" type="number" min="0" step="0.01" placeholder="0"></div>
     <div class="row"><span class="muted">목표 달성률</span><b id="lpct" style="font-family:var(--font-d);font-size:1.4rem;font-variant-numeric:tabular-nums">0%</b></div>
     <div class="bar" aria-hidden="true"><div id="lbar"></div></div>
     <div class="jsum" style="border-top:0;padding-top:0">
-      <div class="row jtotal"><span>총 저축 합계<button class="tip" type="button" id="ttlsub" aria-label="설명 보기" data-tip="기존 세이빙 + Saving − 지출">i</button></span><b id="ttl">$0</b></div>
+      <div class="row jtotal"><span>총 저축 합계<button class="tip" type="button" id="ttlsub" aria-label="설명 보기" data-tip="기존 세이빙 + 이번 지역 순저축">i</button></span><b id="ttl">$0</b></div>
       <div class="row"><span><span class="muted">한화 약</span> <span id="ttlkrw" style="font-weight:600">₩0</span><button class="tip" type="button" id="fxdate" aria-label="설명 보기" data-tip="">i</button></span></div>
       <div class="row"><span class="muted">목표까지</span><span id="lleft">$0</span></div>
       <div class="row" data-est-only><span>예상 최종 저축액<button class="tip" type="button" id="finnote" aria-label="설명 보기" data-tip="">i</button></span><span><span id="fin" style="font-weight:600">$0</span> <span class="muted" id="finpct"></span></span></div>
@@ -392,14 +480,14 @@ select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:
     <details class="fold">
     <summary><h2 id="otitle">기존 세이빙</h2></summary>
     <div class="fold-body">
-    <div id="accts"></div>
+    <p class="note">기록을 시작하기 직전의 잔액만 입력해 주세요. 기록한 급여를 포함하면 중복 계산돼요.</p><div id="accts"></div>
     <button class="btn" id="acadd" type="button">+ 계좌 추가</button>
     <div class="row"><span>계좌 합계</span><b id="acsum" style="font-family:var(--font-d);font-variant-numeric:tabular-nums">$0</b></div>
     <div id="archwrap" hidden>
-      <div class="muted" style="margin-bottom:4px">이전 기록 (Reset한 직장·지역)</div>
+      <div class="muted" style="margin-bottom:4px">이전 기록 (보관한 직장·지역)</div>
       <div id="arch"></div>
     </div>
-    <div class="row"><span id="ojcl">Saving</span><b id="ojc" style="font-family:var(--font-d);font-variant-numeric:tabular-nums">$0</b></div>
+    <div class="row"><span id="ojcl">이번 지역 순저축</span><b id="ojc" style="font-family:var(--font-d);font-variant-numeric:tabular-nums">$0</b></div>
     <div class="row" data-est-only><label for="pend">근무 종료일 (예상)<button class="tip" type="button" aria-label="설명 보기" data-tip="예상 최종 저축액 계산에 써요.">i</button></label><input id="pend" type="date" style="width:auto"></div>
     <div class="row" id="grange" style="gap:6px;flex-wrap:wrap;justify-content:flex-start"><span class="muted" style="font-size:.78rem;flex-basis:100%">그래프 기간 (보고 싶은 날짜 범위)</span><input id="gfrom" type="date" style="width:auto;flex:1;min-width:120px" aria-label="시작일"><span class="muted">~</span><input id="gto" type="date" style="width:auto;flex:1;min-width:120px" aria-label="종료일"><button class="x" type="button" id="gall">전체</button></div>
     <div class="gwrap"><svg id="gsvg" viewBox="0 0 360 220" role="img" aria-label="총 세이빙 그래프"></svg><div id="gtip" class="gtip" hidden></div></div>
@@ -416,16 +504,17 @@ select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:
     <details class="fold">
     <summary><h2>Payslip 내역</h2></summary>
     <div class="fold-body">
-    <p class="muted" style="font-size:.8rem;margin:0 0 10px">새 급여는 홈의 Saving에서 입력하면 여기에도 자동으로 기록돼요. 여기는 이전 급여(YTD)를 넣거나 따로 기록할 때 써요.</p>
+    <p class="muted" style="font-size:.8rem;margin:0 0 10px">새 급여는 가계부에서 입력하면 여기에도 자동으로 기록돼요. 여기는 이전 급여(YTD)를 넣거나 따로 기록할 때 써요.</p>
     <form class="lg-form" id="pform">
       <label class="s2">지급일<input id="pdate" type="date" required></label>
       <label class="s4">회사명<input id="pco" type="text" maxlength="60" placeholder="예: 회사 이름" required></label>
       <label class="s2">세전<input id="pg" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00" required></label>
-      <label class="s2"><span>공과금<button class="tip" type="button" aria-label="설명 보기" data-tip="설정의 ‘공제’ 항목(주당 금액 × 급여 주기의 주 수)이 자동으로 들어가요. 이번만 다르면 직접 고치세요. 세후 = 세전 − 세금 − 공과금으로 계산돼요.">i</button></span><input id="pu" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></label>
+      <label class="s2"><span>기타 공제<button class="tip" type="button" aria-label="설명 보기" data-tip="설정의 ‘공제’ 항목(주당 금액 × 급여 주기의 주 수)이 자동으로 들어가요. 이번만 다르면 직접 고치세요. 세후 = 세전 − 세금 − 기타 공제으로 계산돼요.">i</button></span><input id="pu" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></label>
       <label class="s2">슈퍼<input id="psu" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></label>
+      <label class="full">실제 원천징수액 (PAYG · 선택)<input type="number" min="0" step="0.01" placeholder="페이슬립의 Tax withheld" id="ptaxIn"></label>
       <label class="full"><span>세후<button class="tip" type="button" aria-label="설명 보기" data-tip="세전만 입력하면 세후·슈퍼는 설정의 세율·슈퍼 %로 자동 계산돼요. payslip의 실제 금액과 다르면 직접 고쳐 주세요.">i</button></span><input id="pn" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0.00" required></label>
       <label class="full" style="flex-direction:row;align-items:center;gap:8px"><input id="pytd" type="checkbox" style="width:auto"> YTD (회계연도 누계)<button class="tip" type="button" aria-label="설명 보기" data-tip="YTD는 이 payslip의 금액이 회계연도 시작부터 지급일까지의 누계라는 뜻이에요. 이 계산기를 쓰기 전에 받은 급여는 마지막 payslip의 YTD 금액만 입력하면 돼요. 회사별로 가장 최근 YTD 금액을 기준으로, 그 날짜 이후의 payslip만 더해서 계산해요.">i</button></label>
-      <label class="full" style="flex-direction:row;align-items:center;gap:8px"><input id="psv" type="checkbox" checked style="width:auto"> <span id="psvl">Saving에도 받은 돈으로 같이 기록</span><button class="tip" type="button" aria-label="설명 보기" data-tip="켜 두면 세후 금액이 홈의 Saving에 받은 돈으로 같이 들어가요. 통장 입금액이 다르거나 이미 Saving에 적었다면 꺼 주세요. YTD(누계)는 입금액이 아니라서 자동으로 꺼져요.">i</button></label>
+      <label class="full" style="flex-direction:row;align-items:center;gap:8px"><input id="psv" type="checkbox" checked style="width:auto"> <span id="psvl">가계부에도 입금으로 기록</span><button class="tip" type="button" aria-label="설명 보기" data-tip="켜 두면 세후 금액이 가계부에 받은 돈으로 같이 들어가요. 통장 입금액이 다르거나 이미 Saving에 적었다면 꺼 주세요. YTD(누계)는 입금액이 아니라서 자동으로 꺼져요.">i</button></label>
       <button class="btn full" type="submit">Payslip 추가</button>
     </form>
     <ul class="lg-list" id="plist"></ul>
@@ -440,10 +529,11 @@ select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:
   </div>
 
   <div class="card" id="taxcard" data-tab="docs">
-    <h2>세금 계산 ($45,000 초과분)<button class="tip" type="button" aria-label="설명 보기" data-tip="Payslip에 적은 세전 합계가 기준이에요. 슈퍼는 소득에 넣지 않았고, 메디케어 등 다른 항목은 계산하지 않은 대략적인 추정치예요. 실제 세금은 ATO 기준으로 확인하세요.">i</button></h2>
+    <h2>워홀 세금 추정<button class="tip" type="button" aria-label="설명 보기" data-tip="Payslip에 적은 세전 합계가 기준이에요. 슈퍼는 소득에 넣지 않았고, 메디케어 등 다른 항목은 계산하지 않은 대략적인 추정치예요. 실제 세금은 ATO 기준으로 확인하세요.">i</button></h2>
     <div class="row"><label for="pfy">회계연도 (7월~6월)</label><select id="pfy"></select></div>
-    <div class="jsum" style="border-top:0;padding-top:0"><div class="row jtotal"><span>추가로 낼 초과 세금</span><b class="due" id="tdue">$0</b></div></div>
-    <details class="fold">
+    <div class="jsum" style="border-top:0;padding-top:0"><div class="row jtotal"><span id="taxLabel">예상 차액</span><b class="due" id="tdue">$0</b></div></div>
+    <p class="note">2024/25~2026/27 워홀 세율 적용 대상의 세전 급여만 가정한 단순 추정치예요. 공제, 다른 소득, 거주자 예외 등은 반영하지 않아요. <a href="https://www.ato.gov.au/tax-rates-and-codes/tax-rates-working-holiday-makers" target="_blank" rel="noopener">ATO 적용 조건</a></p>
+    <details class="fold" id="taxDetails">
     <summary><h2>세부 계산</h2></summary>
     <div class="fold-body">
     <div class="row"><span>연간 세전 소득 (Payslip 합계)</span><b id="tinc">$0</b></div>
@@ -453,7 +543,7 @@ select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:
     </table>
     <div class="jsum">
       <div class="row"><span>총 예상 세금</span><span id="ttot">$0</span></div>
-      <div class="row"><span>이미 뗀 세금 (15% 가정)</span><span id="twh">$0</span></div>
+      <div class="row"><span>기록한 원천징수액</span><span id="twh">$0</span></div>
     </div>
     </div>
     </details>
@@ -478,10 +568,11 @@ select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:
     const g=parseFloat($('pg').value);
     if(!(g>=0)){ if(!tn) $('pn').value=''; if(!ts) $('psu').value=''; return }
     fillU();
-    if(!tn) $('pn').value=r2(Math.max(0,g*(1-pct('tx')/100)-pct('pu')));
+    const tax=$('ptaxIn').value===''?g*pct('tx')/100:pct('ptaxIn');
+    if(!tn) $('pn').value=r2(Math.max(0,g-tax-pct('pu')));
     if(!ts) $('psu').value=r2(g*pct('sp')/100);
   }
-  const defUtil=()=>{ const A=window.__A||{ded:[]}, w=window.__payWeeks||2; return Math.round(A.ded.reduce((a,d)=>a+d.w*w,0)*100)/100 };
+  const defUtil=()=>{ if(window.__primaryJob&&!window.__primaryJob())return 0; const A=window.__A||{ded:[]}, w=window.__payWeeks||2; return Math.round(A.ded.reduce((a,d)=>a+d.w*w,0)*100)/100 };
   window.__defUtil=defUtil;
   function fillU(){ if(!tu) $('pu').value=defUtil()>0?r2(defUtil()):'' }
   $('pu').addEventListener('input',()=>{tu=$('pu').value!=='';auto()});
@@ -489,6 +580,7 @@ select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:
   setTimeout(fillU,1500);
   window.__fillU=fillU;
   $('pg').addEventListener('input',auto);
+  $('ptaxIn').addEventListener('input',auto);
   $('pn').addEventListener('input',()=>{tn=$('pn').value!==''});
   $('psu').addEventListener('input',()=>{ts=$('psu').value!==''});
   $('pform').addEventListener('submit',()=>{ setTimeout(()=>{tn=false;ts=false;tu=false;fillU()},0) });
@@ -514,12 +606,12 @@ window.addEventListener('load',function(){
   function inp(type,key,ph,extra){ const i=el('input'); i.type=type; if(type==='number'){i.step='0.01';i.min='0';i.inputMode='decimal'} i.placeholder=ph||''; i.value=S[key]; i.addEventListener('input',()=>{S[key]=i.value; $('obe').textContent=''}); if(extra) Object.assign(i,extra); return i }
   function opts(list,get,set){ const w=el('div'); list.forEach(([v,t,d])=>{ const b=el('button','ob-opt'); b.type='button'; b.append(el('b','',t)); if(d) b.append(el('span','ob-od',d)); b.setAttribute('aria-pressed',String(get()===v)); b.addEventListener('click',()=>{ set(v); $$('.ob-opt',w).forEach(x=>x.setAttribute('aria-pressed','false')); b.setAttribute('aria-pressed','true'); $('obe').textContent=''; draw(true) }); w.append(b) }); return w }
   const copy={
-    intro:{t:'워홀 저축 계산기에 오신 걸 환영해요',d:'일한 시간을 적으면 급여, 세금, 저축이 자동으로 계산돼요. 먼저 몇 가지만 물어볼게요. 1분이면 끝나요.'},
+    intro:{t:'지금은 워홀의 어느 단계인가요?',d:'지금 필요한 것부터 시작해요. 나중에 홈에서 언제든 바꿀 수 있어요.'},
     wage:{t:'평일 시급이 얼마예요?',d:'페이슬립이나 계약서에 적힌 평일 시급이에요. 캐주얼(casual)이면 캐주얼 시급을 적어 주세요. 단위는 AUD(호주달러)예요.'},
     same:{t:'주말·공휴일 시급도 같아요?',d:'토·일요일이나 공휴일에 시급이 다르면 알려 주세요. 캐주얼은 보통 평일보다 높아요.'},
     cycle:{t:'급여를 얼마나 자주 받아요?',d:'페이슬립을 받는 주기예요. 이 주기에 맞춰 달력이 나뉘어요.'},
     first:{t:'이 직장에서 처음 일한 날은 언제예요?',d:'지금 일하는 곳의 첫 출근일이에요. 총 저축 그래프의 시작점으로 써요. 정확한 날짜를 몰라도 대략 맞으면 괜찮아요.'},
-    period:{t:'급여 계산 기간은 언제부터예요?',d:"가장 최근 페이슬립의 'Pay period' 칸을 보면 '날짜 ~ 날짜'로 적혀 있어요. 그중 앞쪽 날짜(시작일)를 골라 주세요. 달력이 이 날짜부터 급여 기간별로 나뉘어요. 아래에서 로스터 시작일(근무표 한 주의 시작 요일)도 골라 주세요."},
+    period:{t:'급여 계산 기간은 언제부터예요?',d:"가장 최근 페이슬립의 'Pay period' 칸을 보면 '날짜 ~ 날짜'로 적혀 있어요. 앞쪽 날짜를 골라 주세요. 아직 못 받았다면 비워 두세요. 첫 출근일로 임시 설정해요. 달력이 이 날짜부터 급여 기간별로 나뉘어요. 아래에서 로스터 시작일(근무표 한 주의 시작 요일)도 골라 주세요."},
     payday:{t:'급여는 언제 들어와요?',d:"페이슬립의 'Payment day'(또는 Pay date)에 적힌 날짜예요. 가장 최근 날짜를 골라 주세요. 다음 급여일을 계산해서 알려드려요. 모르면 건너뛰어도 돼요."},
     ded:{t:'급여에서 빠지는 돈이 있어요?',d:'숙소비나 전기·수도처럼 급여에서 매주 빠지는 돈이에요. 없으면 건너뛰기를 눌러 주세요. 더 추가하는 건 나중에 설정에서 할 수 있어요.'},
     sav:{t:'지금 모아 둔 돈이 있어요?',d:'통장에 있는 저축 금액을 합쳐서 적어 주세요. 총 저축의 출발점이 돼요. 목표 금액도 정하면 달성률을 보여드려요. 둘 다 건너뛰어도 돼요.'},
@@ -528,11 +620,11 @@ window.addEventListener('load',function(){
     const id=vis()[idx], c=copy[id], f=$('obf');
     $('obt').textContent=c.t; $('obd').textContent=c.d; if(!keep) $('obe').textContent='';
     f.textContent='';
-    if(id==='intro'){ const ol=el('ol','ob-ol'); ['처음에 한 번만 기본 정보를 입력해요','매일(또는 매주) 급여 탭에서 일한 시간을 적어요','홈에서 총 저축을 확인해요'].forEach(x=>ol.append(el('li','',x))); f.append(ol) }
+    if(id==='intro') f.append(opts([['출국 준비','출국 준비','초기 자금과 생활비 계획하기'],['구직 중','구직 중','보유액으로 생활할 수 있는 기간 계산하기'],['근무 중','근무 중','시급과 급여일 설정하기'],['여행 · 휴식','여행 · 휴식','지출과 남은 예산 확인하기']],()=>S.stage,v=>S.stage=v));
     if(id==='wage') f.append(field('평일 시급 (AUD)',inp('number','r1','예: 30')));
     if(id==='same'){
       f.append(opts([['same','평일과 같아요'],['diff','다르게 입력할게요']],()=>S.same,v=>{S.same=v}));
-      if(S.same==='diff'){ f.append(field('주말(토·일) 시급 (AUD)',inp('number','r2','예: 40')),field('공휴일 시급 (AUD)',inp('number','rh','예: 40'),'비워 두면 주말 시급과 같게 해요')) }
+      if(S.same==='diff'){ f.append(field('주말 기본 시급 (일요일은 설정에서 변경 가능)',inp('number','r2','예: 40')),field('공휴일 시급 (AUD)',inp('number','rh','예: 40'),'비워 두면 주말 시급과 같게 해요')) }
     }
     if(id==='cycle') f.append(opts([['14','2주마다','2주에 한 번 페이슬립을 받아요'],['7','매주','매주 페이슬립을 받아요'],['0','매달','한 달에 한 번 받아요']],()=>S.L===null?null:String(S.L),v=>{S.L=parseInt(v,10)}));
     if(id==='first') f.append(field('첫 출근일',inp('date','first')));
@@ -543,7 +635,7 @@ window.addEventListener('load',function(){
     }
     if(id==='payday') f.append(field('급여 받는 날 (Payment day)',inp('date','pay')));
     if(id==='ded'){ f.append(field('항목 이름',inp('text','dname','예: 숙소비',{maxLength:40})),field('매주 빠지는 금액 (AUD)',inp('number','damt','예: 150'))) }
-    if(id==='sav'){ f.append(field('지금 모아 둔 돈 (AUD)',inp('number','sav','예: 3000')),field('저축 목표 (AUD, 선택)',inp('number','goal','예: 20000'))) }
+    if(id==='sav'){ if(!$('accts').querySelector('.ac')) f.append(field('기록 시작 전 보유액 (AUD)',inp('number','sav','예: 3000')));f.append(field('저축 목표 (AUD, 선택)',inp('number','goal','예: 20000'))) }
     const last=id==='sav', first=id==='intro', opt=id==='ded'||id==='sav'||id==='payday';
     $('obprev').hidden=first; $('obskip').hidden=!opt;
     $('obnext').textContent=first?'시작하기':last?'완료':'다음';
@@ -557,14 +649,14 @@ window.addEventListener('load',function(){
     if(id==='same'){ if(!S.same) return err('하나를 골라 주세요.'); if(S.same==='diff'&&!(num(S.r2)>0)) return err('주말 시급을 입력해 주세요.') }
     if(id==='cycle'&&S.L===null) return err('하나를 골라 주세요.');
     if(id==='first'&&!S.first) return err('날짜를 골라 주세요.');
-    if(id==='period'&&!S.date) return err('날짜를 골라 주세요.');
+    if(id==='period'&&!S.date) S.date=S.first;
     return true;
   }
   function applyStep(id){
     const rate=k=>$$('#ajobs input').find(i=>(i.getAttribute('aria-label')||'').endsWith(' '+k+' 시급'));
     if(id==='same'){
       const r1=num(S.r1), r2=S.same==='same'?r1:num(S.r2), rh=S.same==='same'?r1:(num(S.rh)||r2);
-      setVal(rate('평일'),r1); setVal(rate('주말'),r2); setVal(rate('공휴일'),rh);
+      setVal(rate('평일'),r1); setVal(rate('주말'),r2); setVal(rate('공휴일'),rh); setVal(rate('일요일'),r2);
     }
     if(id==='cycle') setVal($('kcyc'),String(S.L));
     if(id==='first'){ setVal($('ps'),S.first); setVal($('cstart'),S.first) }
@@ -578,7 +670,7 @@ window.addEventListener('load',function(){
       if(!row){ $('aadd').click(); row=$$('#aitems .ai').pop() }
       if(row){ const c=row.children; setVal(c[0],S.dname.trim()||'공제'); setVal(c[1],num(S.damt)); setVal(c[2],'w'); setVal(c[3],'ded') }
     }
-    if(num(S.sav)>0){
+    if(num(S.sav)>0&&!$('accts').querySelector('.ac')){
       $('acadd').click(); let row=$$('#accts .ac').pop();
       if(row){ setVal(row.querySelector('select'),'__custom'); row=$$('#accts .ac').pop(); const cn=row.querySelector('.cn'); if(cn) setVal(cn,'기존 저축'); row=$$('#accts .ac').pop(); setVal(row.querySelector('input[type=number]'),num(S.sav)) }
     }
@@ -586,9 +678,14 @@ window.addEventListener('load',function(){
   }
   function close(done){ ov.hidden=true; document.body.style.overflow=''; if(done&&st) st.set('onb',true) }
   function open(){ idx=0; Object.assign(S,{r1:'',same:null,r2:'',rh:'',L:null,first:'',date:'',ws:'1',pay:'',dname:'',damt:'',sav:'',goal:''}); ov.hidden=false; document.body.style.overflow='hidden'; ov.scrollTop=0; draw(); }
-  function finish(){ applyEnd(); close(true); setTimeout(()=>startTour(),350) }
+  function finish(){ applyEnd(); close(true); window.__ledgerRender(); document.querySelector('[data-go=pay]').click() }
   function next(){
     const id=vis()[idx]; if(!validate(id)) return;
+    if(id==='intro'){
+      if(!S.stage)return err('현재 단계를 골라 주세요.');
+      st.set('stage',S.stage);
+      if(S.stage!=='근무 중'){close(true); window.__ledgerRender(); $('phase').click(); return}
+    }
     applyStep(id);
     if(id==='sav'){ finish(); return }
     idx=Math.min(idx+1,vis().length-1); draw(); ov.scrollTop=0;
@@ -598,8 +695,8 @@ window.addEventListener('load',function(){
   $('obprev').addEventListener('click',()=>{ if(idx>0){ idx--; draw(); ov.scrollTop=0 } });
   $('obx').addEventListener('click',()=>close(true));
   document.addEventListener('keydown',e=>{ if(!ov.hidden&&e.key==='Enter'&&e.target.tagName==='INPUT'){ e.preventDefault(); next() } });
-  const re=$('onbre'); if(re) re.addEventListener('click',()=>{ const b=document.querySelector('.tb[data-go=home]'); if(b) b.click(); open() });
-  setTimeout(()=>{ const j=window.__jobs||[]; if(!(st&&st.get('onb')===true)&&!j.some(x=>x.r1>0||x.r2>0)) open() },1400);
+  const re=$('onbre'); if(re) re.addEventListener('click',()=>{ $('jobPick').selectedIndex=0; $('jobPick').dispatchEvent(new Event('change')); const b=document.querySelector('.tb[data-go=home]'); if(b) b.click(); open() });
+  setTimeout(()=>{ const j=window.__jobs||[]; if(!(st&&st.get('onb')===true)&&!j.some(x=>x.r1>0||x.r2>0)) open() },0);
   window.__onbOpen=open;
 
   /* ---- 사용법 둘러보기 (실제 화면을 가리키며 안내) ---- */
@@ -617,9 +714,9 @@ window.addEventListener('load',function(){
       {tab:'pay',sel:['.rsbar'],t:'로스터 시작일과 전체 달력',d:"로스터 시작일은 "+ws+"이에요. 달력의 주 합계가 이 요일부터 끊겨요. 옆 '전체 달력 보기'를 누르면 이번 달 전체가 보여요."},
       {tab:'pay',sel:['#kdays'],t:'여기에 일한 시간을 적어요',d:'가장 중요한 칸이에요. 일한 날짜에 근무시간을 적고, 쉬는 날은 비워 두세요. 날짜 숫자를 누르면 공휴일로 표시돼요. 주말·공휴일은 설정한 시급으로 자동 계산돼요.'},
       {tab:'pay',sel:['.jsum'],t:'급여 내역',d:'적은 시간으로 계산한 세전 급여, 세금, 공제, 실수령이 여기 정리돼요. 슈퍼는 별도로 적립돼서 따로 보여줘요.'},
-      {tab:'home',sel:['#juliacard'],t:'Saving (홈)',d:'받은 돈과 쓴 돈을 직접 기록하는 곳이에요.'+(first?' 첫 출근일('+fd(first)+')부터 쌓여요.':'')+' 직장을 옮길 때는 Reset으로 새로 시작할 수 있어요.'},
+      {tab:'book',sel:['#juliacard'],t:'가계부',d:'받은 돈과 쓴 돈을 직접 기록하는 곳이에요.'+(first?' 첫 출근일('+fd(first)+')부터 쌓여요.':'')+' 지역을 옮길 때는 이전 내역을 보관하고 새로 시작할 수 있어요.'},
       {tab:'home',sel:['#basecard'],t:'총 저축',d:'모아 둔 돈(기존 세이빙 계좌)과 Saving, 지출을 합쳐서 보여줘요.'+(goal>0?' 목표 $'+Math.round(goal).toLocaleString('en-US')+' 대비 달성률과 그래프도 나와요.':' 목표를 정하면 달성률과 그래프가 나와요.')+' 한화로 환산한 금액도 볼 수 있어요.'},
-      {tab:'docs',sel:['#pscard'],t:'Payslip 기록',d:'새 급여는 홈의 Saving에서 입력하면 여기에도 자동으로 쌓여요. 여기 쌓인 페이슬립으로 아래 세금을 계산해요.'},
+      {tab:'docs',sel:['#pscard'],t:'Payslip 기록',d:'새 급여는 가계부에서 입력하면 여기에도 자동으로 쌓여요. 여기 쌓인 페이슬립으로 아래 세금을 계산해요.'},
       {tab:'docs',sel:[()=>document.getElementById('pytd').closest('label')],t:'이전 급여는 YTD로',d:'앱을 쓰기 전이나 이전 직장에서 받은 급여는 회사별로 마지막 페이슬립의 YTD 금액만 넣으면 돼요. 이 칸을 체크하고 추가하세요.'},
       {tab:'docs',sel:['#taxcard'],t:'세금 계산',d:'쌓아 둔 페이슬립을 바탕으로 $45,000를 넘는 소득에 붙는 세금을 대략 계산해 줘요.'},
       {tab:'set',sel:['#ajobs'],t:'직장·시급 설정',d:'처음에 입력한 시급('+wage+')이 여기 있어요. 직장이 여러 곳이면 추가하고, 시급이 바뀌면 여기서 고치세요. 세율·슈퍼, 공제·지출 항목도 이 탭에 있어요.'},
@@ -675,11 +772,11 @@ window.addEventListener('load',function(){
   if(st&&st.onChange) st.onChange(()=>setTimeout(syncKa,0));
   syncKa(); setTimeout(syncKa,600);
   function sync(){
-    $('hmlab').textContent=T('knl')||'실수령'; $('hmnetv').textContent=T('kn');
+    $('hmlab').textContent='예상 '+T('knl')||'실수령'; $('hmnetv').textContent=T('kn');
     { const pdv=(window.__getPD&&window.__getPD())||'', hp=$('hmpay'); let txt='';
       if(pdv){ const p=pdv.split('-').map(Number), base=new Date(p[0],p[1]-1,p[2]), t0=new Date(), today=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()), L=parseInt($('kcyc').value,10); let nx=base;
         if(L>0){ let g=0; while(nx<today&&g++<2000) nx=new Date(nx.getFullYear(),nx.getMonth(),nx.getDate()+L) }
-        else { nx=new Date(today.getFullYear(),today.getMonth(),base.getDate()); if(nx<today) nx=new Date(today.getFullYear(),today.getMonth()+1,base.getDate()) }
+        else if(nx<today){ const next=m=>new Date(today.getFullYear(),m,Math.min(base.getDate(),new Date(today.getFullYear(),m+1,0).getDate()));nx=next(today.getMonth());if(nx<today)nx=next(today.getMonth()+1); }
         const d=Math.round((nx-today)/864e5); txt='다음 급여일 '+(nx.getMonth()+1)+'/'+nx.getDate()+' ('+['일','월','화','수','목','금','토'][nx.getDay()]+') · '+(d===0?'오늘':d+'일 후'); }
       hp.textContent=txt; hp.hidden=!txt; }
     $('hmper').textContent='기간 '+T('kper'); $('hmsub').textContent='세전 '+T('kg')+' · 근무 '+T('kh');
@@ -725,13 +822,14 @@ window.addEventListener('load',function(){
 </div>
 <nav class="tabs" aria-label="메뉴">
   <button class="tb" type="button" data-go="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>홈</button>
+  <button class="tb" type="button" data-go="book"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h6M8 16h4"/></svg>가계부</button>
   <button class="tb" type="button" data-go="pay"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>급여</button>
   <button class="tb" type="button" data-go="docs"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></svg>서류</button>
   <button class="tb" type="button" data-go="set"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>설정</button>
 </nav>
 <script>
 (function(){
-  const wrap=document.querySelector('.wrap'), tabs=['home','pay','docs','set'];
+  const wrap=document.querySelector('.wrap'), tabs=['home','book','pay','docs','set'];
   let cur='home'; try{const t=localStorage.getItem('tab-v1'); if(tabs.includes(t)) cur=t}catch(e){}
   function go(t,scroll){
     cur=t; wrap.dataset.on=t;
@@ -740,20 +838,16 @@ window.addEventListener('load',function(){
     if(scroll) window.scrollTo(0,0);
   }
   document.querySelectorAll('.tabs .tb').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go,true)));
-  const hint=document.getElementById('hint');
-  document.getElementById('hintgo').addEventListener('click',()=>go('set',true));
-  function chk(){ const j=window.__jobs||[]; hint.hidden=j.some(x=>x.r1>0||x.r2>0); }
-  document.addEventListener('input',()=>setTimeout(chk,50)); document.addEventListener('change',()=>setTimeout(chk,50));
-  setTimeout(chk,300); setTimeout(chk,1500);
   go(cur,false);
 })();
 </script>
 
 <script>
+function storageWarning(){ $('storageWarning').hidden=false }
 window.__store=(function(){
   const LS='calc-v1'; let st={}, col=null, timer=null; const subs=[];
   try{st=JSON.parse(localStorage.getItem(LS)||'{}')||{}}catch(e){st={}}
-  const lsave=()=>{try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}};
+  const lsave=()=>{try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){storageWarning()}};
   const push=()=>{ if(!col) return; clearTimeout(timer); timer=setTimeout(()=>{ try{ Promise.resolve(col.doc('calc').set(JSON.parse(JSON.stringify(st)))).catch(()=>{}) }catch(e){} },500) };
   return {
     get:k=>st[k],
@@ -777,7 +871,7 @@ const num=id=>Math.max(0,parseFloat($(id).value)||0);
 const store=window.__store;
 const DEFI=[];
 const uid=()=>'i'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
-const mkJob=o=>({id:String(o.id||uid()),name:String(o.name||'').slice(0,30),r1:Math.max(0,+o.r1||0),r2:Math.max(0,+o.r2||0),rh:Math.max(0,o.rh!=null?(+o.rh||0):(+o.r2||0)),wd:Math.max(0,+o.wd||0),we:Math.max(0,+o.we||0),hr:Math.max(0,+o.hr||0)});
+const mkJob=o=>({id:String(o.id||uid()),name:String(o.name||'').slice(0,30),r1:Math.max(0,+o.r1||0),r2:Math.max(0,+o.r2||0),sun:Math.max(0,+(o.sun??o.r2)||0),rh:Math.max(0,o.rh!=null?(+o.rh||0):(+o.r2||0)),wd:Math.max(0,+o.wd||0),we:Math.min(1,Math.max(0,+o.we||0)),suDays:Math.max(0,+(o.suDays??(o.we-1))||0),hr:Math.max(0,+o.hr||0)});
 let jobs=[mkJob({id:'j1',name:'',r1:0,r2:0,rh:0,wd:0,we:0,hr:0})];
 let items=JSON.parse(JSON.stringify(DEFI)), pendDel=null, pendJob=null;
 const PER={w:'주',d28:'28일',mo:'월'};
@@ -804,22 +898,22 @@ function renderJobs(){
       const sure=pendJob===j.id;
       const del=mk('button',{type:'button',className:'x'+(sure?' sure':''),textContent:sure?'정말 삭제?':'✕',title:'직장 삭제'}); del.setAttribute('aria-label',nmJob(j,idx)+' 삭제');
       del.addEventListener('click',()=>{
-        if(pendJob===j.id){pendJob=null;jobs=jobs.filter(x=>x!==j);renderJobs();calc();persist();wkDraw()}
-        else{pendJob=j.id;renderJobs();setTimeout(()=>{if(pendJob===j.id){pendJob=null;renderJobs()}},3000)}
+        if(pendJob===j.id){if(window.__hasHours(j.id)){alert('근무 기록이 있는 직장은 삭제할 수 없어요. 예상 근무일을 0으로 변경해 주세요.');return}pendJob=null;jobs=jobs.filter(x=>x!==j);renderJobs();calc();persist();wkDraw()}
+        else{pendJob=j.id;renderJobs();setTimeout(()=>{if(pendJob===j.id){if(window.__hasHours(j.id)){alert('근무 기록이 있는 직장은 삭제할 수 없어요. 예상 근무일을 0으로 변경해 주세요.');return}pendJob=null;renderJobs()}},3000)}
       });
       r.append(del);
     } else r.append(mk('span'));
     const cell=(key,pre,suf,max,step)=>{
       const w=mk('label',{className:'jc'}); if(pre) w.append(mk('span',{className:'pu',textContent:pre}));
       const i=mk('input',{type:'number',min:'0',step,inputMode:'decimal',value:j[key]}); if(max) i.max=max;
-      i.setAttribute('aria-label',nmJob(j,idx)+' '+({r1:'평일 시급',r2:'주말 시급',rh:'공휴일 시급',wd:'평일 일수',we:'주말 일수',hr:'하루 근무시간'})[key]);
-      i.addEventListener('input',()=>{j[key]=Math.max(0,parseFloat(i.value)||0);calc();persist()});
+      i.setAttribute('aria-label',nmJob(j,idx)+' '+({r1:'평일 시급',r2:'주말 시급',sun:'일요일 시급',rh:'공휴일 시급',wd:'평일 일수',we:'토요일 일수',suDays:'일요일 일수',hr:'하루 근무시간'})[key]);
+      i.addEventListener('input',()=>{j[key]=Math.min(max?Number(max):Infinity,Math.max(0,parseFloat(i.value)||0));calc();persist()});
       w.append(i); if(suf) w.append(mk('span',{className:'pu',textContent:suf})); return w;
     };
     const hd=t=>mk('span',{className:'jhd',textContent:t});
-    r.append(mk('div',{className:'f3'},[hd('평일'),hd('주말'),hd('공휴일'),cell('r1','$','','','0.01'),cell('r2','$','','','0.01'),cell('rh','$','','','0.01'),cell('wd','','일/주','5','0.5'),cell('we','','일/주','2','0.5'),mk('span',{className:'jhd',textContent:'—'})]));
+    r.append(mk('div',{className:'f3'},[hd('평일'),hd('토요일'),hd('일요일'),hd('공휴일'),cell('r1','$','','','0.01'),cell('r2','$','','','0.01'),cell('sun','$','','','0.01'),cell('rh','$','','','0.01'),cell('wd','','일/주','5','0.5'),cell('we','','일/주','1','0.5'),cell('suDays','','일/주','1','0.5'),mk('span',{className:'jhd',textContent:'—'})]));
     const h2=mk('div',{className:'jh2'},[mk('span',{textContent:'하루 근무시간'}),cell('hr','','시간','16','0.25')]); r.append(h2);
-    r.querySelectorAll('.f3>*').forEach((el,i)=>{ if(i>=6) el.setAttribute('data-est-only','') });
+    r.querySelectorAll('.f3>*').forEach((el,i)=>{ if(i>=8) el.setAttribute('data-est-only','') });
     h2.setAttribute('data-est-only','');
     box.append(r);
   });
@@ -880,7 +974,7 @@ function calc(){
   const days=(isNaN(d1)||isNaN(d2)||d2<d1)?0:Math.round((d2-d1)/864e5)+1;
   WEEKS=days/7;
   let gw=0,hrs=0,dayN=0,hday=0;
-  jobs.forEach(j=>{gw+=j.hr*(j.wd*j.r1+j.we*j.r2);hrs+=j.hr*(j.wd+j.we);dayN+=j.wd+j.we;hday=j.hr});
+  jobs.forEach(j=>{gw+=j.hr*(j.wd*j.r1+j.we*j.r2+j.suDays*j.sun);hrs+=j.hr*(j.wd+j.we+j.suDays);dayN+=j.wd+j.we+j.suDays;hday=j.hr});
   const tw=gw*num('tx')/100, spp=num('sp');
   const ded=items.filter(i=>i.kind==='ded'), exp=items.filter(i=>i.kind==='exp');
   const dW=ded.reduce((a,i)=>a+wkAmt(i),0), eW=exp.reduce((a,i)=>a+wkAmt(i),0);
@@ -928,7 +1022,7 @@ store.onChange(applyState);
   const r2=v=>Math.round(v*100)/100;
   const store=window.__store, K='timesheet-v1';
   const startD=()=>{const v=KA||$('ps').value, p=v?v.split('-').map(Number):null; return p&&p.length===3&&!isNaN(p[0])?new Date(p[0],p[1]-1,p[2]):new Date()};
-  const HOL=['2026-12-25','2026-12-26','2026-12-28','2027-01-01','2027-01-26'];
+  const HOL=[];
   const DN=['일','월','화','수','목','금','토'], DFULL=['일요일','월요일','화요일','수요일','목요일','금요일','토요일'];
   const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
   const add=(d,k)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+k);
@@ -936,36 +1030,70 @@ store.onChange(applyState);
   let KA='', PD='';
   let data={}, L=14, WS=1;   // L: 14 = 2-week pay, 7 = weekly pay, 0 = monthly pay; WS: roster week start day (1 = Monday)
   const t0=new Date(); const today=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate());
-  const J=()=>window.__jobs&&window.__jobs.length?window.__jobs:[{id:'j1',name:'',r1:0,r2:0,rh:0}];
+  let selected='',cycles={};
+  const allJobs=()=>window.__jobs;
+  const current=()=>allJobs().find(j=>j.id===selected)||allJobs()[0];
+  const J=()=>[current()];
   const jn=(j,i)=>j.name||('직장 '+(i+1));
   const hoursOf=(e,jid,idx)=>{ if(!e||e.h==null) return 0; if(typeof e.h==='object') return +e.h[jid]||0; return idx===0?(+e.h||0):0 };
   // roster cycles are counted from the last roster-start weekday on or before the job start
-  const anchor=()=>{const b=startD(); return add(new Date(b.getFullYear(),b.getMonth(),b.getDate()),-((b.getDay()-WS+7)%7))};
+  const anchor=()=>{const b=startD(); return KA?b:add(b,-((b.getDay()-WS+7)%7))};
   const firstOf=d=>new Date(d.getFullYear(),d.getMonth(),1);
   const lastOf=d=>new Date(d.getFullYear(),d.getMonth()+1,0);
   const payWeeks=()=>L===0?52/12:L/7;
   const payLabel=()=>L===0?'한 달':(L/7)+'주';
   function loadState(){
     const w=store.get('wk');
-    if(w&&w.d){KA=w.ka||'';PD=w.pd||'';data=w.d;L=w.L===7?7:w.L===0?0:14;WS=(w.ws>=0&&w.ws<=6)?w.ws:1;return}
+    if(w&&w.d){cycles=w.cycles||{}; selected=w.selected||'';KA=w.ka||'';PD=w.pd||'';data=w.d;L=w.L===7?7:w.L===0?0:14;WS=(w.ws>=0&&w.ws<=6)?w.ws:1;return}
     try{const o=JSON.parse(localStorage.getItem(K)||'null'); if(o&&o.d){data=o.d; L=JSON.parse(localStorage.getItem(K+'-len')||'null')===7?7:14; WS=1; return}}catch(e){}
     data={}; KA='';PD=''; L=14; WS=1;
   }
   loadState();
+  selected=current().id;
+  // Preserve rates for pre-upgrade hours before the user changes settings.
+  const rates=j=>({r1:j.r1,r2:j.r2,sun:j.sun,rh:j.rh});
+  const legacyDays=['2026-12-25','2026-12-26','2026-12-28','2027-01-01','2027-01-26'];
+  for(const [k,e] of Object.entries(data)){
+    if(typeof e.h==='number')e.h={[allJobs()[0].id]:e.h};
+    if(!e.rates&&e.h&&legacyDays.includes(k))e.hol=e.hol??true;
+    e.rates=e.rates||{};
+    for(const j of allJobs())if(e.h?.[j.id]&&!e.rates[j.id])e.rates[j.id]=rates(j);
+  }
+  window.__hasHours=id=>Object.values(data).some(e=>e.h?.[id]>0);
   let cyc=0, cmon=firstOf(today), mon=firstOf(today), full=false;
   function setCycFromDate(d){ if(L===0) cmon=firstOf(d); else cyc=Math.max(0,Math.floor(Math.round((d-anchor())/864e5)/L)); }
   function syncGlobals(){ window.__payWeeks=payWeeks(); window.__payLabel=payLabel(); $('kcyc').value=String(L); $('kws').value=String(WS); }
   const wsSel=$('kws'); for(let i=0;i<7;i++){const o=document.createElement('option'); o.value=String(i); o.textContent='로스터 시작: '+DFULL[i]; wsSel.append(o)}
   syncGlobals(); setCycFromDate(today);
-  const save=()=>store.set('wk',{d:data,L,ws:WS,ka:KA,pd:PD});
+  function save(){
+    cycles[selected]={L,ws:WS,ka:KA,pd:PD};
+    store.set('wk',{d:data,L,ws:WS,ka:KA,pd:PD,cycles,selected});
+  }
+  if(Object.keys(data).length){
+    for(const j of allJobs())cycles[j.id]??={L,ws:WS,ka:KA,pd:PD};
+    save();
+  }
+  function switchJob(id){
+    selected=id;
+    const c=cycles[id]||{L:14,ws:1,ka:'',pd:''};
+    L=c.L;WS=c.ws;KA=c.ka;PD=c.pd;
+    full=false;syncGlobals();setCycFromDate(today);
+    $('kanchor').value=KA||$('ps').value; $('kpd').value=PD;
+    save();draw();window.__calc();
+  }
+  $('jobPick').onchange=()=>switchJob($('jobPick').value);
+  window.__primaryJob=()=>selected===allJobs()[0].id;
+
   const cycRange=()=>{ if(L===0) return [firstOf(cmon),lastOf(cmon)]; const s=add(anchor(),cyc*L); return [s,add(s,L-1)] };
   function dayStat(d){
     const k=iso(d), e=data[k]||{}, jobs=J(), wend=d.getDay()===0||d.getDay()===6, hol=e.hol!==undefined?e.hol:HOL.includes(k);
     let h=0,g=0; const per={};
-    jobs.forEach((j,idx)=>{const hh=hoursOf(e,j.id,idx), rate=hol?j.rh:wend?j.r2:j.r1; per[j.id]={h:hh,g:hh*rate}; h+=hh; g+=hh*rate});
+    jobs.forEach((j,idx)=>{const hh=hoursOf(e,j.id,idx),r=e.rates?.[j.id]||j,rate=hol?r.rh:d.getDay()===0?r.sun:wend?r.r2:r.r1; per[j.id]={h:hh,g:hh*rate}; h+=hh; g+=hh*rate});
     return {k,hol,wend,h,g,per};
   }
   function draw(){
+    if(selected!==current().id){switchJob(current().id);return}
+    $('jobPick').replaceChildren(...allJobs().map((j,i)=>new Option(jn(j,i),j.id,false,j.id===selected)));
     const jobs=J(), box=$('kdays'); box.textContent='';
     const lg=$('klegend'); lg.textContent=''; lg.hidden=jobs.length<2;
     if(jobs.length>1) jobs.forEach((j,i)=>{const sp=mk('span','lg'); sp.append(mk('i','j'+(i%4)),jn(j,i)); lg.append(sp)});
@@ -974,10 +1102,10 @@ store.onChange(applyState);
     const monthView=full||L===0, ref=full?mon:cmon;
     let gs,ge,label;
     if(monthView){ const f=firstOf(ref); gs=add(f,-((f.getDay()-WS+7)%7)); ge=lastOf(ref); label=ref.getFullYear()+'년 '+(ref.getMonth()+1)+'월'; }
-    else { gs=cs; ge=ce; label=(cs.getMonth()+1)+'/'+cs.getDate()+' ~ '+(ce.getMonth()+1)+'/'+ce.getDate(); }
+    else { gs=add(cs,-((cs.getDay()-WS+7)%7)); ge=ce; label=(cs.getMonth()+1)+'/'+cs.getDate()+' ~ '+(ce.getMonth()+1)+'/'+ce.getDate(); }
     $('mlabel').textContent=label;
-    $('mprev').disabled=(!monthView&&cyc===0);
-    $('kfull').textContent=full?'급여 주기만 보기':'전체 달력 보기';
+    $('mprev').disabled=false;
+    $('kfull').hidden=L===0; $('kfull').textContent=full?'급여 주기만 보기':'전체 달력 보기';
     $('kper').textContent=(cs.getMonth()+1)+'/'+cs.getDate()+' ~ '+(ce.getMonth()+1)+'/'+ce.getDate();
     const cal=mk('div','cal');
     for(let c=0;c<7;c++){const dow=(WS+c)%7; cal.append(mk('div','ch'+(dow===0||dow===6?' we':''),DN[dow]))}
@@ -986,7 +1114,7 @@ store.onChange(applyState);
     while(cur<=ge){
       for(let c=0;c<7;c++){
         const d=add(cur,c), st=dayStat(d), e=data[st.k]||{};
-        const out=monthView&&d.getMonth()!==ref.getMonth();
+        const out=monthView?d.getMonth()!==ref.getMonth():d<cs||d>ce; if(out){cal.append(mk('div','cc'));continue}
         const cell=mk('div','cc'+(out?' out':'')+(full&&d>=cs&&d<=ce?' in':''));
         const dn=mk('button','dn'+(st.wend?' we':'')+(st.hol?' hol':'')+(iso(d)===iso(today)?' today':''),String(d.getDate()));
         dn.type='button'; dn.title='눌러서 공휴일 표시'; dn.setAttribute('aria-pressed',String(st.hol)); dn.setAttribute('aria-label',(d.getMonth()+1)+'월 '+d.getDate()+'일 공휴일');
@@ -999,8 +1127,23 @@ store.onChange(applyState);
           inp.addEventListener('input',()=>{
             const cu=data[st.k]||{}; let hh=cu.h;
             if(typeof hh!=='object'||hh===null){ const f=J()[0]; hh={}; if(cu.h!=null&&f) hh[f.id]=+cu.h||0; }
-            data[st.k]={...cu,h:{...hh,[j.id]:Math.max(0,parseFloat(String(inp.value).replace(',','.'))||0)}}; save(); refresh();
+            const raw=inp.value.replace(',','.').trim();
+            if(!/^(?:[0-9]+(?:[.][0-9]*)?|[.][0-9]+)?$/.test(raw)||Number(raw)>24){
+              inp.setCustomValidity('0~24 사이의 시간을 입력해 주세요.');inp.reportValidity();return;
+            }
+            inp.setCustomValidity('');
+            const hours=Number(raw), snapshot={...cu.rates};
+            if(hours&&!snapshot[j.id]){
+              const r=rates(j);
+              if(!(dayStat(d).hol?r.rh:d.getDay()===0?r.sun:d.getDay()===6?r.r2:r.r1)){
+                inp.setCustomValidity('설정에서 해당 요일 시급을 먼저 입력해 주세요.');inp.reportValidity();return;
+              }
+              snapshot[j.id]=r;
+            }
+            if(!hours)delete snapshot[j.id];
+            data[st.k]={...cu,h:{...hh,[j.id]:hours},rates:snapshot}; save(); refresh();
           });
+          inp.addEventListener('blur',()=>{if(!inp.validity.valid){inp.value=hoursOf(data[st.k],j.id,idx)||'';inp.setCustomValidity('')}});
           cell.append(inp);
         });
         cal.append(cell);
@@ -1015,7 +1158,7 @@ store.onChange(applyState);
     const jobs=J(), [cs,ce]=cycRange(), monthView=full||L===0, ref=full?mon:cmon;
     document.querySelectorAll('#kdays .ws').forEach(ws=>{
       const p=ws.dataset.s.split('-').map(Number), s=new Date(p[0],p[1]-1,p[2]); let h=0,g=0;
-      for(let i=0;i<7;i++){const st=dayStat(add(s,i)); h+=st.h; g+=st.g}
+      for(let i=0;i<7;i++){const dt=add(s,i);if(monthView?dt.getMonth()!==ref.getMonth():dt<cs||dt>ce)continue;const st=dayStat(dt); h+=st.h; g+=st.g}
       ws.textContent=''; ws.append(mk('span','',r2(h)+'h'),mk('b','',m0(g)));
     });
     const mt=$('mtot');
@@ -1030,7 +1173,7 @@ store.onChange(applyState);
     const kj=$('kjobs'); kj.textContent='';
     if(jobs.length>1) jobs.forEach((j,i)=>{const row=mk('div','row'); const a=mk('span','',jn(j,i)+' '); a.append(mk('span','muted','('+r2(per[j.id].h)+'h)')); row.append(a,mk('span','',m(per[j.id].g))); kj.append(row)});
     const kd=$('kded'); kd.textContent=''; let dTot=0;
-    A.ded.forEach(d=>{
+    if(window.__primaryJob()) A.ded.forEach(d=>{
       const v=d.w*wks; dTot+=v;
       const row=mk('div','row'); const a=mk('span','',d.name+' '); a.append(mk('span','muted','(주당 '+m(d.w)+' × '+wkTxt+'주)'));
       row.append(a,mk('span','neg',m(-v))); kd.append(row);
@@ -1050,14 +1193,14 @@ store.onChange(applyState);
   const move=dir=>{
     if(full){ mon=new Date(mon.getFullYear(),mon.getMonth()+dir,1); }
     else if(L===0){ cmon=new Date(cmon.getFullYear(),cmon.getMonth()+dir,1); }
-    else { cyc=Math.max(0,cyc+dir); }
+    else { cyc+=dir; }
     draw();
   };
   $('mprev').addEventListener('click',()=>move(-1));
   $('mnext').addEventListener('click',()=>move(1));
   $('kfull').addEventListener('click',()=>{ full=!full; if(full) mon=firstOf(today); draw(); });
   $('kcyc').addEventListener('change',()=>{
-    const ref=cycRange()[0]; const v=parseInt($('kcyc').value,10); L=v===7?7:v===0?0:14;
+    full=false; const ref=today; const v=parseInt($('kcyc').value,10); L=v===7?7:v===0?0:14;
     setCycFromDate(ref); syncGlobals(); save(); draw(); if(window.__calc) window.__calc();
   });
   $('kws').addEventListener('change',()=>{
@@ -1087,7 +1230,7 @@ store.onChange(applyState);
   const rid=()=>'a'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
   const normOpen=o=>{o=o||{};
     const accts=Array.isArray(o.accts)?o.accts.map(a=>({id:String(a.id||rid()),bank:String(a.bank||''),custom:String(a.custom||'').slice(0,40),amt:Math.max(0,+a.amt||0)})):[];
-    const arch=Array.isArray(o.arch)?o.arch.map(r=>({id:String(r.id||rid()),name:String(r.name||''),start:String(r.start||''),end:String(r.end||''),amt:+r.amt||0,ts:+r.ts||0})):[];
+    const arch=Array.isArray(o.arch)?o.arch.map(r=>({id:String(r.id||rid()),name:String(r.name||''),start:String(r.start||''),end:String(r.end||''),amt:+r.amt||0,ts:+r.ts||0,rows:Array.isArray(r.rows)?r.rows:[]})):[];
     return {accts,arch};};
   let entries=[], goal=0, col=null, mode='local', pending=null, editing=null, taxFY=null, openG=new Set(), opening=normOpen(null), fx={rate:870.44,asOf:'2026-12-04'}, plan={end:''}, card={name:'',start:''}, pendAcct=null, pendArch=null, pendReset=false, jcoTouched=false;
   const openTotal=()=>opening.accts.reduce((a,x)=>a+x.amt,0), archTotal=()=>opening.arch.reduce((a,x)=>a+x.amt,0);
@@ -1096,7 +1239,7 @@ store.onChange(applyState);
   const cardName=()=>card.name.trim()||'회사 또는 지역';
   const LS='ledger-v1';
   try{const s=JSON.parse(localStorage.getItem(LS)||'null'); if(s){entries=s.entries||[];goal=s.goal||goal;opening=normOpen(s.opening);fx=s.fx||fx;plan=s.plan||plan;if(s.card)card={name:String(s.card.name||''),start:s.card.start||card.start}}}catch(e){}
-  function saveLocal(){try{localStorage.setItem(LS,JSON.stringify({entries,goal,opening,fx,plan,card}))}catch(e){}}
+  function saveLocal(){try{localStorage.setItem(LS,JSON.stringify({entries,goal,opening,fx,plan,card}))}catch(e){storageWarning()}}
   function drawGraph(){
     const svg=$('gsvg'); svg.textContent='';
     const NS='http://www.w3.org/2000/svg';
@@ -1104,12 +1247,12 @@ store.onChange(applyState);
     const W=360,H=220,L=44,R=14,T=16,B=26,DAY=86400000;
     const tms=str=>{const [y,m,d]=(str||'').split('-').map(Number);return y?Date.UTC(y,m-1,d):NaN};
     const gf=tms($('gfrom').value), gt=tms($('gto').value);
-    const cs=tms(card.start); let start=isNaN(cs)?Date.UTC(d0.getFullYear(),d0.getMonth(),d0.getDate())-DAY:cs-DAY;
+    const cs=tms(historyRows().map(e=>e.date).concat(card.start||[]).sort()[0]); let start=isNaN(cs)?Date.UTC(d0.getFullYear(),d0.getMonth(),d0.getDate())-DAY:cs-DAY;
     if(!isNaN(gf)) start=gf-DAY;
     const endT=!isNaN(gt)?Math.max(gt,start+DAY):null;
-    const base=openTotal()+archTotal();
+    const base=openTotal()+opening.arch.filter(a=>!a.rows.length).reduce((v,a)=>v+a.amt,0);
     const ev={};
-    entries.forEach(e=>{
+    historyRows().forEach(e=>{
       if(e.kind!=='pay'&&e.kind!=='save'&&e.kind!=='spend') return;
       let t=tms(e.date); if(isNaN(t)) return; if(endT!=null&&t>endT) return; t=Math.max(t,start);
       ev[t]=(ev[t]||0)+(e.kind==='spend'?-e.amount:e.amount);
@@ -1161,9 +1304,9 @@ store.onChange(applyState);
   ['gfrom','gto'].forEach(i=>$(i).addEventListener('change',()=>drawGraph()));
   $('gall').addEventListener('click',()=>{$('gfrom').value='';$('gto').value='';drawGraph()});
   function render(){
-    $('lgoal').value=goal;
+    if(document.activeElement!==$('lgoal'))$('lgoal').value=goal;
     const nmC=cardName();
-    $('jtitle').textContent='Saving';
+    $('jtitle').textContent=card.name||'수입 및 지출 기록';
     $('otitle').textContent='기존 세이빙';
     $('jnote').textContent='실제로 받은 돈만 적어요.';
     if(document.activeElement!==$('cname')) $('cname').value=card.name;
@@ -1180,7 +1323,7 @@ store.onChange(applyState);
     const net=sv-sp;
     $('ttl').textContent=money(net);
     const jsv=net-openTotal()-archTotal();
-    $('ttlsub').dataset.tip='총 저축 합계 = 기존 세이빙'+(opening.arch.length?' + 이전 기록':'')+' + Saving − 지출';
+    $('ttlsub').dataset.tip='총 저축 합계 = 기존 세이빙'+(opening.arch.length?' + 이전 기록':'')+' + 이번 지역 순저축';
     $('ojc').textContent=money2(jsv);
     $('jts').textContent=money2(jsv);
     $('ojc').classList.toggle('negval',jsv<0); $('jts').classList.toggle('negval',jsv<0); $('ttl').classList.toggle('negval',net<0);
@@ -1216,8 +1359,8 @@ store.onChange(applyState);
       slips.forEach(sl=>{const fy=fyOf(sl.date); if(!(fy>0)) return; const key=fy+'|'+(sl.company||'').trim().toLowerCase(); (groups[key]=groups[key]||{fy,list:[]}).list.push(sl)});
       Object.values(groups).forEach(g=>{
         const ytds=g.list.filter(x=>x.ytd).sort((a,b)=>(a.date||'').localeCompare(b.date||'')||(a.ts||0)-(b.ts||0)); const base=ytds[ytds.length-1];
-        const o=byFY[g.fy]=byFY[g.fy]||{gross:0,net:0,sup:0};
-        g.list.forEach(x=>{ if(base&&x!==base&&(x.ytd||(x.date||'')<=(base.date||''))) return; o.gross+=x.gross||0; o.net+=x.amount; o.sup+=x.super||0; });
+        const o=byFY[g.fy]=byFY[g.fy]||{gross:0,net:0,sup:0,paid:0,missing:0};
+        g.list.forEach(x=>{ if(base&&x!==base&&(x.ytd||(x.date||'')<=(base.date||''))) return; o.gross+=x.gross||0; o.net+=x.amount; o.sup+=x.super||0;if(x.withheld==null)o.missing++;else o.paid+=x.withheld; });
       });}
     const pg=Object.values(byFY).reduce((a,o)=>a+o.gross,0), pn=Object.values(byFY).reduce((a,o)=>a+o.net,0), ps=Object.values(byFY).reduce((a,o)=>a+o.sup,0);
     $('pgross').textContent=money2(pg);$('pnet').textContent=money2(pn);$('psuper').textContent=money2(ps);$('ptax').textContent=money2(pg-pn);
@@ -1239,7 +1382,12 @@ store.onChange(applyState);
       tb.append(tr);
     });
     $('tinc').textContent=money2(inc); $('ttot').textContent=money2(tot);
-    $('twh').textContent=money2(inc*0.15); $('tdue').textContent=money2(Math.max(0,tot-inc*0.15));
+    const annual=byFY[taxFY], diff=Math.round((tot-(annual?.paid||0))*100)/100;
+    const supported=taxFY>=2024&&taxFY<=2026;
+    $('taxDetails').hidden=!supported;
+    $('twh').textContent=money2(annual?.paid||0);
+    $('taxLabel').textContent=diff<0?'예상 환급 차액':'예상 추가 납부액';
+    $('tdue').textContent=!supported?'세율 확인 필요':!annual?'기록 없음':annual.missing?'원천징수액 '+annual.missing+'건 미입력':money2(Math.abs(diff));
     const rowOf=(e,list)=>{
       const li=document.createElement('li');
       if(editing===e.id){
@@ -1248,6 +1396,7 @@ store.onChange(applyState);
         const dI=mk('input',{type:'date',value:e.date||''});
         let kS=null;
         if(e.kind!=='pay'&&e.kind!=='payslip'){kS=mk('select');[['save','저축'],['spend','지출']].forEach(([v,t])=>kS.append(mk('option',{value:v,textContent:t})));kS.value=e.kind;}
+        const cats=$('category').cloneNode(true); cats.removeAttribute('id'); cats.value=e.category||'기타';
         const aI=mk('input',{type:'number',min:'0.01',step:'0.01',value:e.amount});
         const isPay=e.kind==='pay';
         const isPS=e.kind==='payslip';
@@ -1256,24 +1405,28 @@ store.onChange(applyState);
         const sI=(isPay||isPS)?mk('input',{type:'number',min:'0',step:'0.01',value:e.super||0}):null;
         const lab=(t,i)=>{const l=mk('label',{className:'elab'});l.append(t,i);return l};
         const mI=mk('input',{type:'text',maxLength:60,value:(isPS?e.company:e.memo)||'',className:'wide'});
+        const taxI=mk('input',{type:'number',min:'0',step:'0.01',value:e.withheld??''});
+        if(isPS)li.append(lab('실제 원천징수액',taxI));
         const yI=isPS?mk('input',{type:'checkbox',checked:!!e.ytd}):null;
         const bar=mk('div',{className:'ebtns'});
         const sv=mk('button',{type:'button',className:'btn',textContent:'저장'});
         const cc=mk('button',{type:'button',className:'x',textContent:'취소'});
         const dl=mk('button',{type:'button',className:'x'+(pending===e.id?' sure':''),textContent:pending===e.id?(pairId(e.id)&&entries.some(x=>x.id===pairId(e.id))?'정말 삭제 (연결 기록 포함)':'정말 삭제'):'삭제'});
-        sv.addEventListener('click',()=>{const amt=parseFloat(aI.value);if(!(amt>0))return;editing=null;pending=null;update({...e,date:dI.value,kind:kS?kS.value:e.kind,amount:Math.round(amt*100)/100,...(isPay?{gross:Math.max(0,parseFloat(gI.value)||0),util:Math.max(0,parseFloat(uI.value)||0),super:Math.max(0,parseFloat(sI.value)||0)}:{}),...(isPS?{company:mI.value.trim(),gross:Math.max(0,parseFloat(gI.value)||0),super:Math.max(0,parseFloat(sI.value)||0),util:Math.max(0,parseFloat(uI.value)||0),ytd:yI.checked}:{}),memo:mI.value.trim()})});
+        sv.addEventListener('click',()=>{const amt=parseFloat(aI.value);if(!(amt>0)||!dI.value||dI.value>localDay()){alert('금액과 날짜를 확인하세요. 미래 날짜는 기록할 수 없어요.');return}
+          if(isPS&&yI.checked&&!e.ytd&&entries.some(x=>x.id===pairId(e.id))){alert('입금과 연결된 페이슬립은 누계로 바꿀 수 없어요. YTD는 따로 등록하세요.');return}
+          editing=null;pending=null;update({...e,date:dI.value,kind:kS?kS.value:e.kind,category:kS?cats.value:e.category,amount:Math.round(amt*100)/100,...(isPay?{gross:Math.max(0,parseFloat(gI.value)||0),util:Math.max(0,parseFloat(uI.value)||0),super:Math.max(0,parseFloat(sI.value)||0)}:{}),...(isPS?{withheld:taxI.value===''?null:Math.max(0,+taxI.value),company:mI.value.trim(),gross:Math.max(0,parseFloat(gI.value)||0),super:Math.max(0,parseFloat(sI.value)||0),util:Math.max(0,parseFloat(uI.value)||0),ytd:yI.checked}:{}),memo:mI.value.trim()})});
         cc.addEventListener('click',()=>{editing=null;pending=null;render()});
         dl.addEventListener('click',()=>{ if(pending===e.id){pending=null;editing=null;remove(e.id)} else {pending=e.id;render()} });
         bar.append(sv,cc,dl);
-        li.append(dI);if(kS)li.append(kS);
-        if(isPay){li.append(lab('세전',gI),lab('세후·실제 입금',aI),lab('공과금',uI),lab('슈퍼',sI));}else if(isPS){li.append(lab('세전',gI),lab('세후',aI),lab('공과금',uI),lab('슈퍼',sI));}else li.append(aI);
+        li.append(dI);if(kS)li.append(kS,cats);
+        if(isPay){li.append(lab('세전',gI),lab('세후·실제 입금',aI),lab('기타 공제',uI),lab('슈퍼',sI));}else if(isPS){li.append(lab('세전',gI),lab('세후',aI),lab('기타 공제',uI),lab('슈퍼',sI));}else li.append(aI);
         if(isPS){const lm=lab('회사명',mI);lm.style.gridColumn='1/-1';const ly=lab('YTD (연초부터 누계)',yI);ly.style.cssText='grid-column:1/-1;flex-direction:row;align-items:center;gap:8px';yI.style.width='auto';li.append(lm,ly,bar);}else li.append(mI,bar);
         list.append(li);return;
       }
       const d=document.createElement('span');d.className='d';d.textContent=(e.date||'').slice(5).replace('-','/');
-      const m=document.createElement('span');m.className='m';const lb=document.createElement('b');lb.className='k-'+e.kind;lb.textContent=e.kind==='payslip'?(e.company||'(회사명 없음)'):e.kind==='pay'?'입금':e.kind==='save'?'저축':'지출';m.append(lb);if(e.kind!=='payslip')m.append(' '+(e.memo||''));
-      if(e.kind==='payslip'){const sm=document.createElement('small');sm.className='muted';sm.style.display='block';sm.textContent='세전 '+money2(e.gross||0)+' · 슈퍼 '+money2(e.super||0)+(e.util?' · 공과금 '+money2(e.util):'')+(e.ytd?' · YTD 누계':'');m.append(sm);}
-      if(e.kind==='pay'&&(e.gross||e.util||e.super)){const sm=document.createElement('small');sm.className='muted';sm.style.display='block';sm.textContent='세전 '+money2(e.gross||0)+' · 슈퍼 '+money2(e.super||0)+' · 공과금 '+money2(e.util||0);m.append(sm);}
+      const m=document.createElement('span');m.className='m';const lb=document.createElement('b');lb.className='k-'+e.kind;lb.textContent=e.kind==='payslip'?(e.company||'(회사명 없음)'):e.kind==='pay'?'입금':e.kind==='save'?'저축':(e.category||'기타');m.append(lb);if(e.kind!=='payslip')m.append(' '+(e.memo||''));
+      if(e.kind==='payslip'){const sm=document.createElement('small');sm.className='muted';sm.style.display='block';sm.textContent='세전 '+money2(e.gross||0)+' · 슈퍼 '+money2(e.super||0)+(e.util?' · 기타 공제 '+money2(e.util):'')+(e.ytd?' · YTD 누계':'');m.append(sm);}
+      if(e.kind==='pay'&&(e.gross||e.util||e.super)){const sm=document.createElement('small');sm.className='muted';sm.style.display='block';sm.textContent='세전 '+money2(e.gross||0)+' · 슈퍼 '+money2(e.super||0)+' · 기타 공제 '+money2(e.util||0);m.append(sm);}
       const a=document.createElement('span');a.className='a'+(e.kind==='spend'?' neg':'');a.textContent=(e.kind==='spend'?'-':'+')+money2(e.amount);
       li.tabIndex=0;li.setAttribute('role','button');li.title='눌러서 수정';
       const go=()=>{editing=e.id;pending=null;render()};
@@ -1293,7 +1446,7 @@ store.onChange(applyState);
         const d=document.createElement('span'); d.className='d'; d.textContent=g.fy>0?(g.fy+'/'+String((g.fy+1)%100).padStart(2,'0')):'';
         const m=document.createElement('span'); m.className='m'; const b=document.createElement('b'); b.textContent=g.co||'(회사명 없음)'; m.append(b);
         const sm=document.createElement('small'); sm.className='muted'; sm.style.display='block';
-        sm.textContent=(base?'YTD '+(base.date||'').slice(5).replace('-','/')+' 기준 + ':'')+'페이슬립 '+g.list.length+'건 · 세전 '+money2(T.gross)+' · 슈퍼 '+money2(T.sup)+(T.util?' · 공과금 '+money2(T.util):'')+' '+(isOpen?'▲':'▼');
+        sm.textContent=(base?'YTD '+(base.date||'').slice(5).replace('-','/')+' 기준 + ':'')+'페이슬립 '+g.list.length+'건 · 세전 '+money2(T.gross)+' · 슈퍼 '+money2(T.sup)+(T.util?' · 기타 공제 '+money2(T.util):'')+' '+(isOpen?'▲':'▼');
         m.append(sm);
         const a=document.createElement('span'); a.className='a'; a.textContent='+'+money2(T.net);
         li.append(d,m,a);
@@ -1304,6 +1457,7 @@ store.onChange(applyState);
       });
     }
     drawGraph();
+    dashboard(net);
     $('lstatus').textContent=mode==='db'?'이 기록은 내 계정에만 저장돼요. 다른 사람에게 보이지 않아요.':'이 기록은 이 브라우저에만 저장돼요. 다른 기기에서는 보이지 않아요.';
   }
   window.__ledgerRender=render;
@@ -1329,8 +1483,12 @@ store.onChange(applyState);
     ev.preventDefault();
     const amt=parseFloat($('lamt').value);
     if(!(amt>0)) return;
-    const ts=Date.now();
-    add({id:'e_'+ts,ts,date:$('ldate').value,kind:'spend',amount:Math.round(amt*100)/100,memo:$('lmemo').value.trim()});
+    const ts=Date.now(),date=$('ldate').value,period=$('repeat').value;
+    const expense={id:'e_'+ts,ts,date,kind:'spend',amount:Math.round(amt*100)/100,memo:$('lmemo').value.trim(),category:$('category').value};
+    if(period){
+      plan.rules=[...(plan.rules||[]),{...expense,period,index:1}]; $('repeat').value='';
+    }
+    add(expense); postDue();
     $('lamt').value='';$('lmemo').value='';
   });
   $('jlink').addEventListener('change',()=>{$('jgi').required=$('jlink').checked});
@@ -1338,9 +1496,11 @@ store.onChange(applyState);
   const jfillU=()=>{ if(!jtu){ const d=window.__defUtil?window.__defUtil():0; $('jui').value=d>0?jr(d):'' } };
   function jauto(){ const g=parseFloat($('jgi').value); jfillU();
     if(!(g>=0)){ if(!jtn) $('jamt').value=''; if(!jts) $('jsu').value=''; return }
-    if(!jtn) $('jamt').value=jr(Math.max(0,g*(1-jp('tx')/100)-jp('jui')));
+    const tax=$('jtaxIn').value===''?g*jp('tx')/100:jp('jtaxIn');
+    if(!jtn) $('jamt').value=jr(Math.max(0,g-tax-jp('jui')));
     if(!jts) $('jsu').value=jr(g*jp('sp')/100); }
   $('jgi').addEventListener('input',jauto);
+  $('jtaxIn').addEventListener('input',jauto);
   $('jui').addEventListener('input',()=>{jtu=$('jui').value!=='';jauto()});
   $('jamt').addEventListener('input',()=>{jtn=$('jamt').value!==''});
   $('jsu').addEventListener('input',()=>{jts=$('jsu').value!==''});
@@ -1353,12 +1513,18 @@ store.onChange(applyState);
   const psvSync=()=>{ const y=$('pytd').checked; $('psv').disabled=y; if(y) $('psv').checked=false; else if(!$('psv').dataset.t) $('psv').checked=true; };
   $('psv').addEventListener('change',()=>{ $('psv').dataset.t='1' });
   $('pytd').addEventListener('change',psvSync);
+  function duplicate(date,company,amount,ytd){
+    return entries.some(e=>e.kind==='payslip'&&!!e.ytd===ytd&&e.date===date&&e.amount===amount&&(e.company||'').trim().toLowerCase()===company.toLowerCase())
+      && !confirm('같은 회사·날짜·금액의 페이슬립이 있어요. 그래도 추가할까요?');
+  }
+  const readTax=id=>$(id).value===''?null:num(id);
   $('pform').addEventListener('submit',ev=>{
     ev.preventDefault();
     const net=parseFloat($('pn').value), gr=parseFloat($('pg').value);
-    if(!(net>=0)||!(gr>=0)) return;
+    if(!(net>=0)||!(gr>=0)||duplicate($('pdate').value,$('pco').value.trim(),net,$('pytd').checked)) return;
+    const withheld=readTax('ptaxIn');$('ptaxIn').value='';
     const ts=Date.now();
-    add({id:'ps_'+ts,ts,date:$('pdate').value,kind:'payslip',amount:Math.round(net*100)/100,gross:Math.round(gr*100)/100,super:Math.max(0,parseFloat($('psu').value)||0),util:Math.max(0,parseFloat($('pu').value)||0),company:$('pco').value.trim(),ytd:$('pytd').checked});
+    add({id:'ps_'+ts,ts,withheld,date:$('pdate').value,kind:'payslip',amount:Math.round(net*100)/100,gross:Math.round(gr*100)/100,super:Math.max(0,parseFloat($('psu').value)||0),util:Math.max(0,parseFloat($('pu').value)||0),company:$('pco').value.trim(),ytd:$('pytd').checked});
     if($('psv').checked&&!$('pytd').checked&&net>0) add({id:'p_'+ts,ts,date:$('pdate').value,kind:'pay',amount:Math.round(net*100)/100,gross:Math.round(gr*100)/100,util:Math.max(0,parseFloat($('pu').value)||0),super:Math.max(0,parseFloat($('psu').value)||0),memo:$('pco').value.trim()});
     $('pn').value='';$('pg').value='';$('psu').value='';$('pu').value='';$('pytd').checked=false;delete $('psv').dataset.t;psvSync();
   });
@@ -1367,8 +1533,10 @@ store.onChange(applyState);
     const amt=parseFloat($('jamt').value);
     if(!(amt>0)) return;
     const ts=Date.now();
+    if($('jlink').checked&&duplicate($('jdate').value,$('jco').value.trim()||card.name.trim(),amt,false))return;
+    const withheld=readTax('jtaxIn');$('jtaxIn').value='';
     add({id:'p_'+ts,ts,date:$('jdate').value,kind:'pay',amount:Math.round(amt*100)/100,gross:Math.max(0,parseFloat($('jgi').value)||0),util:Math.max(0,parseFloat($('jui').value)||0),super:Math.max(0,parseFloat($('jsu').value)||0),memo:$('jmemo').value.trim()});
-    if($('jlink').checked) add({id:'ps_'+ts,ts,date:$('jdate').value,kind:'payslip',amount:Math.round(amt*100)/100,gross:Math.max(0,parseFloat($('jgi').value)||0),super:Math.max(0,parseFloat($('jsu').value)||0),util:Math.max(0,parseFloat($('jui').value)||0),company:($('jco').value.trim()||card.name.trim())});
+    if($('jlink').checked) add({id:'ps_'+ts,ts,withheld,date:$('jdate').value,kind:'payslip',amount:Math.round(amt*100)/100,gross:Math.max(0,parseFloat($('jgi').value)||0),super:Math.max(0,parseFloat($('jsu').value)||0),util:Math.max(0,parseFloat($('jui').value)||0),company:($('jco').value.trim()||card.name.trim())});
     jcoTouched=false;
     $('jamt').value='';$('jgi').value='';$('jui').value='';$('jsu').value='';$('jmemo').value='';jtn=jts=jtu=false;jfillU();
   });
@@ -1416,16 +1584,11 @@ store.onChange(applyState);
   function buildArch(){
     const box=$('arch'); box.textContent=''; $('archwrap').hidden=!opening.arch.length;
     opening.arch.forEach(r=>{
-      const row=mkE('div',{className:'ar'});
-      const nmE=mkE('span',{textContent:r.name||'(이름 없음)'}); nmE.append(mkE('small',{textContent:(r.start?fmtD(r.start)+' ~ ':'~ ')+fmtD(r.end)}));
-      const amt=mkE('b',{textContent:money2(r.amt)}); if(r.amt<0) amt.classList.add('negval');
-      const sure=pendArch===r.id;
-      const del=mkE('button',{type:'button',className:'x'+(sure?' sure':''),textContent:sure?'정말 삭제? (총 저축에서 빠져요)':'✕',title:'이전 기록 삭제'});
-      del.addEventListener('click',()=>{
-        if(pendArch===r.id){pendArch=null;opening.arch=opening.arch.filter(x=>x!==r);saveOpening()}
-        else{pendArch=r.id;buildArch();setTimeout(()=>{if(pendArch===r.id){pendArch=null;buildArch()}},3000)}
-      });
-      row.append(nmE,amt,del); box.append(row);
+      const detail=mkE('details',{className:'past'});
+      detail.append(mkE('summary',{textContent:(r.name||'이전 기록')+' · '+money2(r.amt)}),mkE('p',{className:'note',textContent:fmtD(r.start)+' ~ '+fmtD(r.end)}));
+      if(!r.rows.length)detail.append(mkE('p',{textContent:'이전 버전에서 합계만 보관된 기록이에요.'}));
+      for(const e of r.rows)detail.append(line(e.date+' '+(e.category||e.memo||'입금'),money2(signed(e))));
+      $('arch').append(detail);
     });
   }
   $('cname').addEventListener('change',()=>{card.name=$('cname').value.trim().slice(0,40);jcoTouched=false;saveCard()});
@@ -1433,12 +1596,13 @@ store.onChange(applyState);
   $('cstartx').addEventListener('click',()=>{card.start='';$('cstart').value='';saveCard()});
   $('creset').addEventListener('click',async()=>{
     const btn=$('creset');
-    if(!pendReset){ pendReset=true; btn.textContent='정말 Reset?'; btn.classList.add('sure'); setTimeout(()=>{pendReset=false;btn.textContent='Reset';btn.classList.remove('sure')},4000); return; }
-    pendReset=false; btn.textContent='Reset'; btn.classList.remove('sure');
+    if(!pendReset){ pendReset=true; btn.textContent='보관 후 새로 시작할까요?'; btn.classList.add('sure'); setTimeout(()=>{pendReset=false;btn.textContent='이 지역 기록 보관';btn.classList.remove('sure')},4000); return; }
+    pendReset=false; btn.textContent='이 지역 기록 보관'; btn.classList.remove('sure');
     const mine=entries.filter(e=>e.kind==='pay'||e.kind==='save'||e.kind==='spend');
     const amt=mine.reduce((a,e)=>a+(e.kind==='spend'?-e.amount:e.amount),0);
     const now=new Date(), today=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
-    if(mine.length) opening.arch.push({id:'r'+Date.now(),name:card.name.trim()||'(이름 없음)',start:card.start,end:today,amt:Math.round(amt*100)/100,ts:Date.now()});
+    if(plan.rules?.length&&confirm('기존 지역의 반복 지출을 모두 중단할까요? 취소하면 새 지역에서도 계속 기록돼요.'))plan.rules=[];
+    if(mine.length) opening.arch.push({id:'r'+Date.now(),name:card.name.trim()||'(이름 없음)',start:card.start,end:today,rows:mine,amt:Math.round(amt*100)/100,ts:Date.now()});
     card={name:'',start:''}; jcoTouched=false;
     if(mode==='db'){
       try{
@@ -1448,15 +1612,165 @@ store.onChange(applyState);
       }catch(err){ $('lstatus').textContent='Reset하지 못했어요. 다시 시도해 주세요.'; }
     } else { entries=entries.filter(e=>!(e.kind==='pay'||e.kind==='save'||e.kind==='spend')); saveLocal(); }
     render();
-    $('lstatus').textContent=mine.length?'Reset했어요. 이전 합계 '+money2(amt)+'는 총 저축의 이전 기록에 남아 있어요. 새 회사 또는 지역 이름을 입력해 주세요.':'Reset했어요. 새 회사 또는 지역 이름을 입력해 주세요.';
+    $('lstatus').textContent=mine.length?'새 기록을 시작했어요. 이전 합계 '+money2(amt)+'는 총 저축의 이전 기록에 남아 있어요. 새 회사 또는 지역 이름을 입력해 주세요.':'새 기록을 시작했어요. 새 회사 또는 지역 이름을 입력해 주세요.';
     $('cname').focus();
   });
   async function setPlanEnd(v){
     if(!v){render();return}
-    plan={end:v};
+    plan={...plan,end:v};
     if(mode==='db'){ try{ await col.doc('plan').set(plan); }catch(err){} } else saveLocal();
     render();
   }
+  // Actual cash movements include archived rows, never YTD or mirrored slips.
+  const signed=e=>e.kind==='spend'?-e.amount:e.amount;
+  const historyRows=()=>entries.filter(e=>e.kind!=='payslip').concat(opening.arch.flatMap(a=>a.rows));
+  const line=(label,value)=>{
+    const row=mkE('div',{className:'row'});
+    row.append(mkE('span',{textContent:label}),mkE('b',{textContent:value}));
+    return row;
+  };
+  const localDay=()=>{
+    const d=new Date();
+    return [d.getFullYear(),pad(d.getMonth()+1),pad(d.getDate())].join('-');
+  };
+  const groups=['숙소','장보기','외식','교통','통신','여행','쇼핑','차량','기타'];
+  const colors=['#27876b','#e0a34b','#ba6774','#6997ba','#9476bb','#5caaa5','#c57f51','#718153','#929994'];
+  groups.forEach(c=>$('category').add(new Option(c,c)));
+  let month=localDay().slice(0,7);
+  function shiftMonth(n){
+    const [y,m]=month.split('-').map(Number);
+    month=isoOf(Date.UTC(y,m-1+n,1)).slice(0,7);
+    render();
+  }
+  $('earlier').onclick=()=>shiftMonth(-1);
+  $('later').onclick=()=>shiftMonth(1);
+  $('thisMonth').onclick=()=>{month=localDay().slice(0,7); render()};
+  const goTab=t=>document.querySelector('[data-go="'+t+'"]').click();
+  $('hours').onclick=()=>goTab('pay');
+  $('gotoJob').onclick=()=>{goTab('set'); $('ascard').open=true; $('ascard').scrollIntoView()};
+  function record(id){
+    goTab('book');
+    const target=$(id);
+    target.closest('details').open=true;
+    $('juliacard').querySelector('details').open=true;
+    target.scrollIntoView({block:'start'});
+  }
+  $('newPay').onclick=()=>record('jform');
+  $('newExpense').onclick=()=>record('lform');
+  $('seeAll').onclick=()=>{
+    goTab('book');
+    document.querySelectorAll('#juliacard details').forEach(el=>el.open=el.id!=='payFold');
+  };
+  const stage=()=>store.get('stage')||(jobs.some(j=>j.r1)?'근무 중':'구직 중');
+  function editPlan(){
+    $('seedLabel').hidden=!!(opening.accts.length||opening.arch.length||entries.length);
+    $('seed').value='';
+    $('stage').value=stage();
+    $('target').value=goal||'';
+    $('earn').value=plan.earn??'';
+    $('cost').value=plan.cost??'';
+    $('deadline').value=plan.deadline||'';
+    $('planDialog').showModal();
+  }
+  $('phase').onclick=$('editPlan').onclick=$('goalLink').onclick=editPlan;
+  $('closePlan').onclick=()=>$('planDialog').close();
+  $('planForm').onsubmit=ev=>{
+    ev.preventDefault();
+    store.set('stage',$('stage').value);
+    goal=num('target');
+    if(!$('seedLabel').hidden&&num('seed'))opening.accts.push({id:rid(),bank:'__custom',custom:'초기 보유액',amt:num('seed')});
+    Object.assign(plan,{earn:num('earn'),cost:num('cost'),deadline:$('deadline').value});
+    saveLocal();render();$('planDialog').close();
+  };
+  function due(rule){
+    const [y,m,d]=rule.date.split('-').map(Number);
+    if(rule.period==='month'){
+      const end=new Date(Date.UTC(y,m+rule.index,0)).getUTCDate();
+      return isoOf(Date.UTC(y,m-1+rule.index,Math.min(d,end)));
+    }
+    return isoOf(Date.UTC(y,m-1,d+Number(rule.period)*rule.index));
+  }
+  function postDue(){
+    let changed=false;
+    for(const rule of plan.rules||[]){
+      if(!['7','14','28','month'].includes(rule.period)||!Number.isSafeInteger(rule.index))continue;
+      for(let count=0;count<10000;count++){
+        const date=due(rule);
+        if(date>localDay())break;
+        const id=rule.id+'_'+rule.index++;
+        entries.push({id,ts:Date.now(),date,amount:rule.amount,memo:rule.memo,category:rule.category,kind:'spend'});
+        changed=true;
+      }
+    }
+    if(changed){saveLocal();render()}
+  }
+  for(const id of ['ldate','jdate','pdate'])$(id).max=localDay();
+  $('manualFX').value=fx.rate;
+  $('manualFX').onchange=()=>{
+    if(num('manualFX')>0){fx={rate:num('manualFX'),asOf:localDay()};saveLocal();render()}
+    else $('manualFX').value=fx.rate;
+  };
+  postDue();
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)postDue()});
+  function dashboard(net){
+    $('phase').textContent=stage()+' ⌄';
+    $('balance').textContent=money2(net);
+    $('kr').textContent='약 '+$('ttlkrw').textContent+' · '+fx.asOf+' 환율';
+    $('goalLink').textContent=goal?'목표 수정 ↗':'목표 설정 ↗';
+    $('progress').style.width=$('lbar').style.width;
+    $('goalLine').replaceChildren(mkE('span',{textContent:goal?'목표 '+money(goal):'시작 잔액 + 수입 − 지출'}),mkE('b',{textContent:goal?$('lpct').textContent:''}));
+    const rows=historyRows().filter(e=>e.date?.slice(0,7)===month).sort((a,b)=>b.date.localeCompare(a.date)||b.ts-a.ts);
+    const sums=new Map();
+    let income=0,spent=0;
+    for(const e of rows){
+      if(e.kind==='spend'){
+        const c=e.category||'기타';
+        spent+=e.amount;sums.set(c,(sums.get(c)||0)+e.amount);
+      }else income+=e.amount;
+    }
+    $('monthName').textContent=month.slice(0,4)+'년 '+Number(month.slice(5))+'월';
+    const metrics=$('numbers');metrics.replaceChildren();
+    for(const [name,amount] of [['받은 돈',income],['지출',spent],['순저축',income-spent]]){
+      const cell=mkE('div');
+      cell.append(mkE('small',{textContent:name}),mkE('strong',{textContent:money2(amount),className:amount<0?'negval':name==='순저축'?'k-save':''}));
+      metrics.append(cell);
+    }
+    const box=$('breakdown'),bar=mkE('div',{className:'bar'});
+    box.replaceChildren();
+    if(spent)box.append(bar);
+    for(const [name,amt] of [...sums].sort((a,b)=>b[1]-a[1])){
+      const row=line(name,money2(amt)), dot=mkE('i'),part=mkE('div');
+      part.style.background=dot.style.background=colors[groups.indexOf(name)]||'#999';
+      part.style.width=100*amt/spent+'%';
+      bar.append(part);row.firstChild.prepend(dot);box.append(row);
+    }
+    const recent=$('recent');recent.replaceChildren();
+    if(!rows.length)recent.append(mkE('p',{className:'note',textContent:'이달 기록이 없어요. 위에서 수입이나 지출을 추가해 보세요.'}));
+    for(const e of rows.slice(0,4))recent.append(line(e.date.slice(5).replace('-','/')+'　'+(e.memo||e.category|| (e.kind==='spend'?'지출':'입금')),money2(signed(e))));
+    const f=$('forecast'),weekly=(plan.earn||0)-(plan.cost||0),gap=Math.max(0,goal-net);
+    f.replaceChildren();
+    if(plan.earn||plan.cost){
+      f.append(line('예상 주간 순저축',money2(weekly)));
+      if(weekly<0) f.append(line('현재 보유액으로 생활 가능한 기간','약 '+(Math.max(0,net)/-weekly).toFixed(1)+'주'));
+      if(goal) f.append(line('목표까지',!gap?'달성 완료':weekly>0?Math.ceil(gap/weekly)+'주':'주간 순저축을 늘려 주세요'));
+    }else f.append(mkE('p',{className:'note',textContent:'주간 수입과 생활비를 입력하면 목표까지 필요한 기간을 계산해요.'}));
+    if(goal&&plan.deadline){
+      const days=(Date.parse(plan.deadline)-Date.parse(localDay()))/86400000;
+      f.append(line(plan.deadline+'까지 필요한 주 저축액',!gap?'달성 완료':days>0?money2(7*gap/days):'목표일을 다시 정해 주세요'));
+    }
+    $('repeatList').replaceChildren();
+    for(const rule of plan.rules||[]){
+      const r=line(rule.memo||rule.category,money2(rule.amount));
+      const stop=mkE('button',{type:'button',className:'x',textContent:'반복 중단'});
+      stop.onclick=()=>{
+        if(!confirm('이후 반복만 중단하고 기존 지출은 남길까요?'))return;
+        plan.rules=plan.rules.filter(x=>x.id!==rule.id);saveLocal();render();
+      };
+      r.append(mkE('small',{textContent:'다음 '+due(rule)}),stop);
+      $('repeatList').append(r);
+    }
+  }
+
   window.__setPlanEnd=setPlanEnd;
   $('pend').addEventListener('change',()=>setPlanEnd($('pend').value));
   render();
@@ -1500,6 +1814,14 @@ store.onChange(applyState);
   function restore(text){
     let o; try{o=JSON.parse(text)}catch(e){msg('백업 내용을 읽을 수 없어요.'); return}
     if(!o||o.app!=='whk-savings'||!o.data||typeof o.data!=='object'){msg('이 앱의 백업이 아니에요.'); return}
+    try{
+      if(!o.data['ledger-v1']&&!o.data['calc-v1'])throw Error();
+      for(const k of KEYS)if(o.data[k]!=null){
+        const obj=JSON.parse(o.data[k]);
+        if(!obj||typeof obj!=='object')throw Error();
+        if(k==='ledger-v1'&&(!Array.isArray(obj.entries)||obj.entries.some(e=>!e||!Number.isFinite(e.amount)||typeof e.date!=='string')))throw Error();
+      }
+    }catch(e){msg('백업 데이터 형식을 확인해 주세요.');return}
     if(armed!==text){armed=text; msg('지금 데이터가 이 백업으로 바뀌어요. 계속하려면 한 번 더 눌러 주세요.'); return}
     try{KEYS.forEach(k=>{ if(typeof o.data[k]==='string') localStorage.setItem(k,o.data[k]); else localStorage.removeItem(k) }); location.reload()}catch(e){msg('복원하지 못했어요.')}
   }
