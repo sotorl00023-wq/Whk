@@ -1,9 +1,27 @@
-const C='whk-v8';
-const CORE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
-self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
-self.addEventListener('fetch',e=>{
-  const r=e.request; if(r.method!=='GET') return;
-  e.respondWith(fetch(r,{cache:'no-cache'}).then(res=>{ if(res&&(res.ok||res.type==='opaque')){const cp=res.clone(); caches.open(C).then(c=>c.put(r,cp))} return res })
-    .catch(()=>caches.match(r,{ignoreSearch:true}).then(m=>m||caches.match('index.html'))));
+const cacheName='whk-v9';
+const core=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'];
+self.addEventListener('install',event=>{
+  event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(core)).then(()=>self.skipWaiting()));
+});
+self.addEventListener('activate',event=>{
+  event.waitUntil(caches.keys().then(keys=>Promise.all(
+    keys.filter(k=>/^whk-v\d+$/.test(k)&&k!==cacheName).map(k=>caches.delete(k))
+  )).then(()=>self.clients.claim()));
+});
+self.addEventListener('fetch',event=>{
+  const req=event.request;
+  if(req.method!=='GET'||!req.url.startsWith(self.registration.scope))return;
+  event.respondWith((async()=>{
+    const cache=await caches.open(cacheName);
+    try{
+      const response=await fetch(req,{cache:'no-cache'});
+      if(response.ok)await cache.put(req,response.clone()).catch(()=>{});
+      return response;
+    }catch(error){
+      const cached=await cache.match(req,{ignoreSearch:true});
+      if(cached)return cached;
+      if(req.mode==='navigate')return (await cache.match('index.html'))||Response.error();
+      return Response.error();
+    }
+  })());
 });
